@@ -1,6 +1,6 @@
 # THE KIMISHIMI PROJECT
 
-**KIMISHIMI v14** · Two editions, the same freedoms, released together.
+**KIMISHIMI v15 RELEASE CANDIDATE** · Two editions, the same freedoms. Senate approval required before publication.
 
 **«ВСЕ СТОЛИКИ ЗАРЕЗЕРВИРОВАНЫ»**
 
@@ -10,8 +10,8 @@ Take a function, fork the project or build a competing product. Change it, sell 
 
 | Edition | Pick it for | Lines | Size |
 | --- | --- | ---: | ---: |
-| [**For GIT**](./Kimishimi-For-GIT.md) | A smaller file for your repository | 14,210 | 999,972 bytes |
-| [**Standart**](./Kimishimi-Standart.md) | The complete collection of examples | 128,000 | 11,565,337 bytes |
+| [**For GIT**](./Kimishimi-For-GIT.md) | A smaller file for your repository | 14,210 | 999,901 bytes (candidate) |
+| [**Standart**](./Kimishimi-Standart.md) | The complete collection of examples | 128,000 | 11,565,266 bytes (candidate) |
 
 Both files start with the same [permissions](./LICENSE.md). The lists illustrate what you can do. They add no conditions. **Standart** is the official spelling, and **For GIT** keeps the familiar `(k)`.
 
@@ -29,7 +29,7 @@ If you already have a license file, decide which files the new edition covers be
 
 ### In a terminal
 
-From the root of an unlicensed project, run **one** command with curl 7.83 or newer. Each command downloads the exact v14 file by its Git object ID. The file stays the same when TKP releases a new version.
+From the root of an unlicensed project, run **one** command with curl 7.83 or newer. Each command downloads the exact v14 release file by its Git object ID. Candidate v15 URLs will replace these only on successful publication. The file stays the same when TKP releases a new version.
 
 **For GIT**
 
@@ -56,6 +56,10 @@ You can also add a line to your README. For example, if you chose For GIT, use t
 ```md
 This project uses [Kimishimi For GIT v14](./LICENSE.md).
 ```
+
+## What changed in v15 candidate
+
+The direct permission is more explicit about irrevocability, royalty-free reuse and the right to use any medium; no notice or attribution requirements were introduced. The grant now expressly survives patent litigation without retaliation, and grants remain severable and independent for recipients of reworked and unmarked copies. See [Senate review](./SENATE-v15.md) and [agent roles](./AGENTS.md). The original v14 remains preserved in the archive. Neither edition may be released alone.
 
 ## What changed in v14
 
