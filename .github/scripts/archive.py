@@ -7,6 +7,7 @@ EDITIONS = {
     "Kimishimi-Standart.md": "Standart",
     "Kimishimi-For-GIT.md": "For GIT",
     "LICENSE.md": "Permissions",
+    "Kimishimi-For-Services.md": "For Services",
 }
 SOURCE = "https://github.com/grabchevsky/The-Kimishimi-Project-/commit/"
 ARCHIVE = Path("archive")

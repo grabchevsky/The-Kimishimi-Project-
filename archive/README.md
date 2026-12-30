@@ -1,6 +1,6 @@
 # Kimishimi archive
 
-Versions **v1–v4** are the original Duoray texts. **v5** introduced Standart and For GIT. Since **v6**, each release also includes a separate copy of the shared permissions.
+Versions **v1–v4** are the original Duoray texts. **v5** introduced Standart and For GIT. Since **v6**, each release also includes a separate copy of the permissions shared by those two editions. **v13** adds a separate [For Services](../Kimishimi-For-Services.md) edition.
 
 Texts from the same release share a version number. Each link opens the text exactly as published. Identical copies share one entry.
 
@@ -10,6 +10,9 @@ Texts from the same release share a version number. Each link opens the text exa
 
 | Version | Published (UTC) | Text | Bytes | Source |
 | --- | --- | --- | ---: | --- |
+| v12 | 2026-12-30 18:29:45 | [Standart](./Kimishimi-Standart/2026-12-30-b42797cfd121.md) | 11,565,349 | [TKP `b42797cf`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/b42797cfd1212e5966f9c5934217a4d8923e41c1) |
+| v12 | 2026-12-30 18:29:45 | [For GIT](./Kimishimi-For-GIT/2026-12-30-b42797cfd121.md) | 999,984 | [TKP `b42797cf`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/b42797cfd1212e5966f9c5934217a4d8923e41c1) |
+| v12 | 2026-12-30 18:29:45 | [Permissions](./LICENSE/2026-12-30-b42797cfd121.md) | 3,126 | [TKP `b42797cf`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/b42797cfd1212e5966f9c5934217a4d8923e41c1) |
 | v11 | 2026-12-30 18:24:49 | [Standart](./Kimishimi-Standart/2026-12-30-f8890c513095.md) | 11,565,345 | [TKP `f8890c51`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/f8890c513095f2f22c40b513d24e59aa580bf1ad) |
 | v11 | 2026-12-30 18:24:49 | [For GIT](./Kimishimi-For-GIT/2026-12-30-f8890c513095.md) | 999,980 | [TKP `f8890c51`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/f8890c513095f2f22c40b513d24e59aa580bf1ad) · [Duoray `25a4e939`](https://github.com/grabchevsky/Duoray-project/commit/25a4e9395a769e92f52a13edd36db5e128245e124c6653826fc002a6ea996b9c) |
 | v11 | 2026-12-30 18:24:49 | [Permissions](./LICENSE/2026-12-30-f8890c513095.md) | 3,122 | [TKP `f8890c51`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/f8890c513095f2f22c40b513d24e59aa580bf1ad) |
