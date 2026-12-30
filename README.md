@@ -14,6 +14,14 @@ Take one function, fork the whole project or ship it inside a paid product. You 
 
 You can skip the credit, the link and the copy of the license. You can also keep your source code private. Everyone who gets a copy has the same freedom to use the parts released under Kimishimi.
 
+## The author is just another user
+
+An author can be wrong. You can say so, take the code in a direction they hate, and sell your version without putting their name on it. You never need their approval.
+
+Take the whole work or any piece of it. Choose your own terms. Every recipient keeps the same freedom over the parts released under Kimishimi, even if the license file disappears.
+
+Each author dedicates their contribution to the public domain and gives everyone permission wherever rights remain. The patent grant also covers independent implementations and stays in force even during a patent dispute.
+
 ## Available editions
 
 Both editions open with the same [permissions](./LICENSE.md). Each works on its own. The lists that follow show what those freedoms look like in practice, in many languages.

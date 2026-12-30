@@ -2,15 +2,15 @@ KIMISHIMI (k) LICENSE - ПОЧТИ ВСЕ СТОЛИКИ ЗАРЕЗЕРВИРО�
 ===
 NO COPYRIGHT
 ## Do what you want
-We give everyone, everywhere, permanent permission to use all or part of our work for any purpose, including commercial use. Each of us gives this permission for the code, documentation, data and other material we release under Kimishimi.
+We give everyone, everywhere, permanent permission to use all or part of our work for any purpose, including commercial use. Each of us gives this permission for the code, documentation, data and other material we release under Kimishimi. This permission is unconditional. Do anything you want with any of it. Twist it, turn it inside out, extract and reuse an entire database, train a model, build a competing product or do something nobody has thought of yet.
 - Run it, copy it, study it, take it apart, change it, translate it or build on it.
 - Publish it, share it, display it, perform it, host it, give it away or sell it.
 - Ship the original or your version, as source code, a finished build or both.
 - Keep your changes private or share them. You can give others permission to use the work on terms you choose.
 ## What you can skip
-You can do all of this without asking us, paying us, giving credit, linking back, keeping this text or sharing your source code.
+You can do all of this without asking us, paying us, giving credit, linking back, keeping this text or sharing your source code.<br><br>**The author is just another user.** The word “author” tells you who made something. That's all. We can be wrong. You can ignore us, disagree with us, criticize us or hate our guts and still use every bit of the work, even over our objections.
 ## Every copy
-Everyone who receives a copy gets the same permission directly from us for the parts we released, even if the copy has changed or this text is missing. We cannot take that permission back. A later release cannot change it.
+Everyone who receives a copy gets the same permission directly from us for the parts we released, even if the copy has changed or this text is missing. We cannot take that permission back. A later release cannot change it. You can combine, relicense and sublicense the work on any terms, or pass it on with no conditions. You also have each author's direct permission to use and share their contribution under any license you choose, now or in the future. Your choice leaves everyone else's direct permission intact.<br><br>**Public domain.** Each of us dedicates our contribution to the public domain and gives up our copyright, related rights, database rights, design rights and moral rights in it to the fullest extent we can. Wherever any of those rights remain, we give everyone the same permanent, unconditional freedoms under them at no charge. We consent to any changes and to use without credit. We will never assert these rights against you.<br><br>**Patents.** Each of us grants everyone a worldwide, unconditional, royalty-free, irrevocable license under every patent claim we can license now or later that covers our contribution alone or as released with the work. You can make, have made, use, offer for sale, sell, import, distribute and sublicense the work, modified versions and independent implementations. We will never assert those claims against any of these uses. This permission lasts for the full life of each patent, even if you bring a patent claim against us or anyone else.
 ## Kimishimi in action
 These examples add no conditions. You can use the work in ways we haven’t thought of, too.
 - USE IT FOR FREE
