@@ -53,12 +53,12 @@ This tells people what you chose for your project. Anyone reusing it can leave o
 
 [Browse the complete archive](./archive/README.md) for every earlier text, including the shared permissions and the originals from Duoray.
 
-- [424-line edition](./archive/Kimishimi-424-lines.md)
-- [2,389-line edition](./archive/Kimishimi-2389-lines.md)
-- [3,789-line edition](./archive/Kimishimi-3789-lines.md)
-- [128,000-line Duoray edition](./archive/Kimishimi-128000-lines.md)
+- [v1 · 424-line edition](./archive/Kimishimi-424-lines.md)
+- [v2 · 2,389-line edition](./archive/Kimishimi-2389-lines.md)
+- [v3 · 3,789-line edition](./archive/Kimishimi-3789-lines.md)
+- [v4 · 128,000-line Duoray edition](./archive/Kimishimi-128000-lines.md)
 
-The [archive](./archive/) preserves each of these editions as published. The [previous Standart and For GIT texts](https://github.com/grabchevsky/The-Kimishimi-Project-/tree/4b88a33cc22e8b803438fecab7f6385bc9b5bf0d) are also available in the project history.
+**v5** introduced [Standart](./archive/Kimishimi-Standart/) and [For GIT](./archive/Kimishimi-For-GIT/). The [shared permissions](./archive/LICENSE/) have their own file starting with **v6**. Texts from the same release share a version number.
 
 ## What makes Kimishimi different?
 

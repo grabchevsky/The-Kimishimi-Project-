@@ -11,7 +11,8 @@ EDITIONS = {
 SOURCE = "https://github.com/grabchevsky/The-Kimishimi-Project-/commit/"
 ARCHIVE = Path("archive")
 INDEX = ARCHIVE / "README.md"
-HEADER = "| --- | --- | ---: | --- |\n"
+HEADER = ("| Version | Published (UTC) | Text | Bytes | Source |\n"
+          "| --- | --- | --- | ---: | --- |\n")
 
 
 def git(*args):
@@ -44,6 +45,27 @@ def collect():
             yield path, oid, date, commit, EDITIONS[name]
 
 
+def version(row):
+    return int(row.split(" | ", 1)[0].removeprefix("| v"))
+
+
+def edition_indexes(rows):
+    for name, title in EDITIONS.items():
+        folder = Path(name).stem
+        path = ARCHIVE / folder / "README.md"
+        if path.resolve() != path.absolute():
+            raise SystemExit(f"Unexpected link in {path}")
+        prefix = f"](./{folder}/"
+        links = [row.replace(prefix, "](./") for row in rows if prefix in row]
+        if not links:
+            continue
+        text = (f"# Kimishimi · {title}\n\n"
+                f"[Current text](../../{name}) · [All versions](../README.md)\n\n"
+                + HEADER + "\n".join(links) + "\n")
+        if not path.exists() or path.read_text(encoding="utf-8") != text:
+            path.write_text(text, encoding="utf-8")
+
+
 def main():
     if git("rev-parse", "--is-shallow-repository").strip() != b"false":
         raise SystemExit("Fetch full history before archiving.")
@@ -52,7 +74,13 @@ def main():
     index = INDEX.read_text(encoding="utf-8")
     if index.count(HEADER) != 1:
         raise SystemExit("Missing or ambiguous archive table.")
-    rows = []
+    intro, table = index.split(HEADER)
+    body, separator, notes = table.partition("\n\n")
+    rows = body.splitlines()
+    # One edition can be superseded before the others from the same release.
+    versions = {row.split(SOURCE, 1)[1].split(")", 1)[0]: version(row)
+                for row in rows if SOURCE in row}
+    latest = max(map(version, rows), default=0)
     for path, oid, date, commit, title in collect():
         if path.resolve() != path.absolute():
             raise SystemExit(f"Unexpected link in {path}")
@@ -62,12 +90,18 @@ def main():
         if git("hash-object", "--no-filters", str(path)).decode().strip() != oid:
             raise SystemExit(f"Copy mismatch in {path}")
         relative = path.relative_to(ARCHIVE).as_posix()
-        rows.append(f"| {date:%Y-%m-%d %H:%M:%S} | [{title}](./{relative}) | "
-                    f"{path.stat().st_size:,} | [TKP `{commit[:8]}`]({SOURCE}{commit}) |\n")
-        print(f"Archived {path}")
-    if rows:
-        INDEX.write_text(index.replace(HEADER, HEADER + "".join(reversed(rows))),
-                         encoding="utf-8")
+        if commit not in versions:
+            latest += 1
+            versions[commit] = latest
+        label = f"v{versions[commit]}"
+        rows.append(f"| {label} | {date:%Y-%m-%d %H:%M:%S} | [{title}](./{relative}) | "
+                    f"{path.stat().st_size:,} | [TKP `{commit[:8]}`]({SOURCE}{commit}) |")
+        print(f"Archived {path} as {label}")
+    rows.sort(key=version, reverse=True)
+    updated = intro + HEADER + "\n".join(rows) + separator + notes
+    if updated != index:
+        INDEX.write_text(updated, encoding="utf-8")
+    edition_indexes(rows)
 
 
 if __name__ == "__main__":
