@@ -1,0 +1,50 @@
+name: Archive Kimishimi editions
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - LICENSE.md
+      - Kimishimi-For-GIT.md
+      - Kimishimi-Standart.md
+      - .github/scripts/archive.py
+      - .github/workflows/archive.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kimishimi-archive
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Save every previously unseen edition
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3; do
+            python3 .github/scripts/archive.py
+            git add -- archive/
+            if git diff --cached --quiet; then
+              echo "Archive is up to date."
+              exit 0
+            fi
+            git commit -m "Archive superseded Kimishimi texts"
+            if git push origin HEAD:main; then exit 0; fi
+            git fetch origin main
+            if git merge-base --is-ancestor HEAD FETCH_HEAD; then exit 0; fi
+            git switch --detach FETCH_HEAD
+          done
+          exit 1
