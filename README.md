@@ -1,6 +1,6 @@
 # THE KIMISHIMI PROJECT
 
-**KIMISHIMI v14** · Two editions, the same freedoms, released together.
+**KIMISHIMI v15** · Two editions, the same freedoms, released together.
 
 **«ВСЕ СТОЛИКИ ЗАРЕЗЕРВИРОВАНЫ»**
 
@@ -10,10 +10,10 @@ Take a function, fork the project or build a competing product. Change it, sell 
 
 | Edition | Pick it for | Lines | Size |
 | --- | --- | ---: | ---: |
-| [**For GIT**](./Kimishimi-For-GIT.md) | A smaller file for your repository | 14,210 | 999,972 bytes |
-| [**Standart**](./Kimishimi-Standart.md) | The complete collection of examples | 128,000 | 11,565,337 bytes |
+| [**For GIT**](./Kimishimi-For-GIT.md) | A smaller file for your repository | 14,210 | 999,986 bytes |
+| [**Standart**](./Kimishimi-Standart.md) | The complete collection of examples | 128,000 | 11,565,351 bytes |
 
-Both files start with the same [permissions](./LICENSE.md). The lists illustrate what you can do. They add no conditions. **Standart** is the official spelling, and **For GIT** keeps the familiar `(k)`.
+After their titles, both files have the same [permissions](./LICENSE.md). The lists illustrate what you can do. They add no conditions. **Standart** is the official spelling, and **For GIT** keeps the familiar `(k)`.
 
 ## Add Kimishimi to your repository
 
@@ -29,33 +29,43 @@ If you already have a license file, decide which files the new edition covers be
 
 ### In a terminal
 
-From the root of an unlicensed project, run **one** command with curl 7.83 or newer. Each command downloads the exact v14 file by its Git object ID. The file stays the same when TKP releases a new version.
+From the root of an unlicensed project, run **one** command with curl 7.83 or newer. Each command downloads the exact v15 file by its Git object ID. The file stays the same when TKP releases a new version.
 
 **For GIT**
 
 ```sh
-curl -fL --no-clobber --remove-on-error -o LICENSE.md -H "Accept: application/vnd.github.raw+json" https://api.github.com/repos/grabchevsky/The-Kimishimi-Project-/git/blobs/8e6aa00df810742418953afbb8ce83da5409aa29
+curl -fL --no-clobber --remove-on-error -o LICENSE.md -H "Accept: application/vnd.github.raw+json" https://api.github.com/repos/grabchevsky/The-Kimishimi-Project-/git/blobs/47d4f1e0457f7f3518c7cd8d6f638e13c6028cc1
 ```
 
 **Standart**
 
 ```sh
-curl -fL --no-clobber --remove-on-error -o LICENSE.md -H "Accept: application/vnd.github.raw+json" https://api.github.com/repos/grabchevsky/The-Kimishimi-Project-/git/blobs/6c9300fb2dd3f3056f708b314c1c174078336dad
+curl -fL --no-clobber --remove-on-error -o LICENSE.md -H "Accept: application/vnd.github.raw+json" https://api.github.com/repos/grabchevsky/The-Kimishimi-Project-/git/blobs/c69d4e0abbc9534cd6fd443f3be6e9e0234a5059
 ```
 
 On Windows PowerShell, use `curl.exe`. If `LICENSE.md` exists, curl saves the download under a numbered name. Check the file you want to publish before committing.
 
 ```sh
 git add -- LICENSE.md
-git commit -m "Use Kimishimi v14" -- LICENSE.md
+git commit -m "Use Kimishimi v15" -- LICENSE.md
 git push
 ```
 
 You can also add a line to your README. For example, if you chose For GIT, use the following line.
 
 ```md
-This project uses [Kimishimi For GIT v14](./LICENSE.md).
+This project uses [Kimishimi For GIT v15](./LICENSE.md).
 ```
+
+## What changed in v15
+
+**You get permission directly, even without a copy.** You can write a compatible implementation from a specification. An intermediary cannot narrow your Kimishimi rights by changing the terms on a copy. You can choose several licenses at once and change your choice later.
+
+**Patent coverage follows what you build.** A contributor may hold a claim that covers a modification or an independent implementation alone. The grant now expressly includes those claims, as well as claims covering combinations. Patent litigation still leaves the grant intact.
+
+**You decide what to share.** The permissions explicitly cover code, documentation and data. You can keep your additions and outputs private. The public domain dedication now also addresses privacy, publicity and unfair competition rights that contributors can waive in the work.
+
+Read the [Senate decisions and comparison](./SENATE-v15.md) or open the original v14 [permissions](./archive/LICENSE/2026-12-30-11ec165f6bd9.md), [For GIT](./archive/Kimishimi-For-GIT/2026-12-30-11ec165f6bd9.md) and [Standart](./archive/Kimishimi-Standart/2026-12-30-11ec165f6bd9.md).
 
 ## What changed in v14
 
@@ -85,7 +95,7 @@ You can keep a mirror online, restore the last release or continue a fork after 
 
 Each contributor dedicates their work to the public domain wherever possible. Where rights remain, the same freedoms apply. Each permission stands on its own, extends to rights the contributor acquires later and stays in place when those rights change hands.
 
-The patent grant covers the parts you use, changes you make and independent implementations, on their own or in combination. It applies to patent claims the contributor can license that cover their contribution alone or as released with the work. The grant lasts for the life of each patent, even if you file a patent claim yourself.
+Each contributor grants the patent claims they can license now or later that cover their contribution, the work, its parts, modifications or independent implementations, alone or in any combination. The grant lasts for the life of each patent, even if you file a patent claim yourself.
 
 #### Optional coverage for a larger project
 
@@ -122,7 +132,7 @@ Every new example should add a distinct way to use the work. The longer the list
 
 ## Development
 
-Standart and For GIT move together. To change the shared permissions, edit `LICENSE.md`, then run the two commands below from the TKP repository root.
+Standart and For GIT move together. Both go through the [same four Senate reviews](./AGENTS.md) before publication. To change the shared permissions, edit `LICENSE.md`, then run the two commands below from the TKP repository root.
 
 ```sh
 python3 .github/scripts/editions.py --write
