@@ -16,11 +16,13 @@ You can skip the credit, the link and the copy of the license. You can also keep
 
 ## The author is just another user
 
+Authorship gives you no patent rights under Kimishimi, no veto and no right to demand credit or royalties. Authors have the same freedom to use the work as everyone else.
+
 An author can be wrong. You can say so, take the code in a direction they hate, and sell your version without putting their name on it. You never need their approval.
 
 Take the whole work or any piece of it. Choose your own terms. Every recipient keeps the same freedom over the parts released under Kimishimi, even if the license file disappears.
 
-Each author dedicates their contribution to the public domain and gives everyone permission wherever rights remain. The patent grant also covers independent implementations and stays in force even during a patent dispute.
+The people and organizations releasing work under Kimishimi dedicate their contributions to the public domain wherever possible. They give everyone the same permissions wherever rights remain. For the patent claims they can license that cover their contributions, the same freedom extends to independent implementations, even during a patent dispute.
 
 ## Available editions
 
