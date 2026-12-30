@@ -4,7 +4,7 @@
 
 **«ВСЕ СТОЛИКИ ЗАРЕЗЕРВИРОВАНЫ»**
 
-The current release is **v11**. Kimishimi is an active, independent project. Its licenses are ready to use in software, documentation, datasets and creative work.
+The current release is **v12**. Kimishimi is an active, independent project. Its licenses are ready to use in software, documentation, datasets and creative work.
 
 [Read the complete permissions](./LICENSE.md) · [Standart](./Kimishimi-Standart.md) · [For GIT](./Kimishimi-For-GIT.md)
 
@@ -12,7 +12,7 @@ The current release is **v11**. Kimishimi is an active, independent project. Its
 
 Take one function, fork the whole project or ship it inside a paid product. You can sell a closed-source build, publish a translation, charge for hosting or give your version away. You choose the terms for your additions.
 
-You can stay anonymous, skip the credit and keep your source code private. You can leave out links, notices and the license file. Kimishimi requires no account, report, signature or payment. Using the work gives us no claim to a share of your additions, outputs or revenue.
+You can stay anonymous, skip the credit and keep your source code private. You can leave out links, notices and the license file. Kimishimi requires no account, report, signature or payment. Using the work gives us no claim to a share of your additions, outputs or revenue. You can sell a competing product. We will never treat reuse alone as unfair competition.
 
 ## The author is just another user
 
@@ -36,6 +36,12 @@ Each contributor dedicates their work to the public domain wherever possible. Wh
 
 The patent grant covers the parts you use, changes you make and independent implementations, on their own or in combination. It applies to patent claims the contributor can license that cover their contribution alone or as released with the work. The grant lasts for the life of each patent, even if you file a patent claim yourself.
 
+### Optional coverage for a larger project
+
+A contributor can explicitly extend the patent grant to an entire software or hardware project. For example, someone releasing a display driver can name a specific e-reader model for patent coverage. Their grant then includes claims they can license that cover the reader as a whole, even when those claims do not cover the driver alone.
+
+Each contributor decides which projects to name for their own grant. You can use the driver without naming a project, asking permission or including a notice.
+
 ## Available editions
 
 Both editions open with the same [permissions](./LICENSE.md). Each works on its own. The lists that follow show what those freedoms look like in practice, in many languages.
@@ -57,7 +63,7 @@ This tells people what you chose for your project. Anyone reusing it can leave o
 
 ## Historical releases
 
-[v10](./archive/LICENSE/2026-12-30-37f460fd1004.md) introduced independent license choice. **v11** makes simultaneous use explicit and adds the promise to withdraw mistaken takedown requests.
+[v10](./archive/LICENSE/2026-12-30-37f460fd1004.md) introduced independent license choice. [v11](./archive/LICENSE/2026-12-30-f8890c513095.md) made simultaneous use explicit and added the promise to withdraw mistaken takedown requests.
 
 [Browse the complete archive](./archive/README.md) for every earlier text, including the shared permissions and the originals from Duoray.
 

@@ -4,6 +4,7 @@
 
 | Version | Published (UTC) | Text | Bytes | Source |
 | --- | --- | --- | ---: | --- |
+| v11 | 2026-12-30 18:24:49 | [For GIT](./2026-12-30-f8890c513095.md) | 999,980 | [TKP `f8890c51`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/f8890c513095f2f22c40b513d24e59aa580bf1ad) · [Duoray `25a4e939`](https://github.com/grabchevsky/Duoray-project/commit/25a4e9395a769e92f52a13edd36db5e128245e124c6653826fc002a6ea996b9c) |
 | v10 | 2026-12-30 18:15:51 | [For GIT](./2026-12-30-37f460fd1004.md) | 999,982 | [TKP `37f460fd`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/37f460fd1004f984ac2462719efa673ad4259212) · [Duoray `70262beb`](https://github.com/grabchevsky/Duoray-project/commit/70262beb5090f04f4d0972878ef4662d8192f48991ed5b56d6558b4787807b09) |
 | v9 | 2026-12-30 18:08:53 | [For GIT](./2026-12-30-4b88a33cc22e.md) | 999,891 | [TKP `4b88a33c`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/4b88a33cc22e8b803438fecab7f6385bc9b5bf0d) · [Duoray `79a31a3f`](https://github.com/grabchevsky/Duoray-project/commit/79a31a3f1e7c50ba259dba20c06ec2a84803d9266eee965dadcb1d159ef0fea8) |
 | v8 | 2026-12-30 17:58:00 | [For GIT](./2026-12-30-2f957f3bb393.md) | 999,708 | [TKP `2f957f3b`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/2f957f3bb393098a1c0763bf960924ffa02f1590) · [Duoray `f89ab5b3`](https://github.com/grabchevsky/Duoray-project/commit/f89ab5b3bce156768827b024e22db08727ff0915a20e7194b6c096ad50372732) |

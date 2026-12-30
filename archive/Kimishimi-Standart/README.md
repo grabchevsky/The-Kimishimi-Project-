@@ -4,6 +4,7 @@
 
 | Version | Published (UTC) | Text | Bytes | Source |
 | --- | --- | --- | ---: | --- |
+| v11 | 2026-12-30 18:24:49 | [Standart](./2026-12-30-f8890c513095.md) | 11,565,345 | [TKP `f8890c51`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/f8890c513095f2f22c40b513d24e59aa580bf1ad) |
 | v10 | 2026-12-30 18:15:51 | [Standart](./2026-12-30-37f460fd1004.md) | 11,565,347 | [TKP `37f460fd`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/37f460fd1004f984ac2462719efa673ad4259212) |
 | v9 | 2026-12-30 18:08:53 | [Standart](./2026-12-30-4b88a33cc22e.md) | 11,565,256 | [TKP `4b88a33c`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/4b88a33cc22e8b803438fecab7f6385bc9b5bf0d) |
 | v8 | 2026-12-30 17:58:00 | [Standart](./2026-12-30-2f957f3bb393.md) | 11,565,073 | [TKP `2f957f3b`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/2f957f3bb393098a1c0763bf960924ffa02f1590) |
