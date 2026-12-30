@@ -1,36 +1,36 @@
 KIMISHIMI (k) LICENSE - ПОЧТИ ВСЕ СТОЛИКИ ЗАРЕЗЕРВИРОВАНЫ
-- NO COPYRIGHT
-- NO JURISDICTION
-- NO RIGHTS RESERVED
-- NO PERMISSION NEEDED
-- NO RESTRICTIONS
-- NO CONDITIONS
-- NO LIMITS
-- NO GATEKEEPERS
-- NO AUTHORITY
-- NO OWNERSHIP CLAIM
-- NO CONTROL CLAIM
-- NO LICENSE PLATE
-- NO LEGAL PLATE
-- NO PAPERWORK
-- NO FORMS
-- NO SIGNATURES
-- NO REGISTRATION
-- NO REPORTING
-- NO WAITING FOR YES
-- NO NEED TO CREDIT
+===
+
+## Do what you want
+We give everyone, everywhere, permanent permission to use all or part of our work for any purpose, including commercial use. Each of us gives this permission for the code, documentation, data and other material we release under Kimishimi.
+- Run it, copy it, study it, take it apart, change it, translate it or build on it.
+- Publish it, share it, display it, perform it, host it, give it away or sell it.
+- Ship the original or your version, as source code, a finished build or both.
+- Keep your changes private or share them. You can give others permission to use the work on terms you choose.
+## What you can skip
+You can do all of this without asking us, paying us, giving credit, linking back, keeping this text or sharing your source code.
+## Every copy
+Everyone who receives a copy gets the same permission directly from us for the parts we released, even if the copy has changed or this text is missing. We cannot take that permission back. A later release cannot change it.
+## Kimishimi in action
+These examples add no conditions. You can use the work in ways we haven’t thought of, too.
+- USE IT FOR FREE
+- SELL IT FOR PROFIT
+- SHIP IT WITHOUT A BYLINE
+- SKIP THE PAPERWORK
+- SKIP THE SIGNUP
+- SKIP THE WAIT
 - NO NEED TO TELL ANYONE
 - NO NEED TO EXPLAIN
 - NO NEED TO JUSTIFY
 - NO NEED TO HIDE IT
 - NO NEED TO KEEP IT SECRET
-- NO NEED TO KEEP IT SAME
+- NO NEED TO KEEP THE ORIGINAL LAYOUT
 - NO NEED TO KEEP IT CLEAN
 - NO NEED TO KEEP IT PRETTY
 - NO NEED TO KEEP IT ORIGINAL
 - NO NEED TO KEEP IT UNCHANGED
 - DO WHAT YOU WANT
-- DO NOTHING YOU WANT
+- OR DO NOTHING
 - USE IT
 - REUSE IT
 - COPY IT
@@ -170,19 +170,19 @@ KIMISHIMI (k) LICENSE - ПОЧТИ ВСЕ СТОЛИКИ ЗАРЕЗЕРВИРО�
 - ANY WAY YOU WANT
 - ANY WAY THEY WANT
 - ANY WAY ANYONE WANTS
-- NO ONE CAN STOP YOU
-- NO ONE CAN STOP THEM
-- NO ONE CAN STOP ANYONE
-- NO JURISDICTION OVER IT
-- NO JURISDICTION OVER YOU
-- NO JURISDICTION OVER THEM
-- NO JURISDICTION OVER ANYONE
-- NO JURISDICTION OVER THIS CODE
-- NO JURISDICTION OVER ANY VERSION
-- NO JURISDICTION OVER ANY FORK
-- NO JURISDICTION OVER ANY COPY
-- NO JURISDICTION OVER ANY CHANGE
-- NO JURISDICTION OVER ANY USE
+- TAKE A SINGLE PATCH
+- BACKPORT A FIX
+- SKIP AN UPDATE
+- REVIVE A LOST PORT
+- HOST A PRIVATE MIRROR
+- PUBLISH A PATCH SET
+- DROP A MODULE
+- KEEP THE OLD API
+- SWAP THE RUNTIME
+- SPLIT A PACKAGE
+- MERGE TWO FORKS
+- VENDOR A LIBRARY
+- START A NEW BRANCH
 - TWIST THE CODE HOWEVER YOU WANT
 - BEND THE CODE HOWEVER YOU WANT
 - BREAK THE CODE HOWEVER YOU WANT
@@ -431,11 +431,11 @@ KIMISHIMI (k) LICENSE - ПОЧТИ ВСЕ СТОЛИКИ ЗАРЕЗЕРВИРО�
 - USE THIS CODE FOR MIGRATIONS
 - USE THIS CODE FOR INTEGRATIONS
 - USE THIS CODE FOR ANYTHING AT ALL
-- NOBODY CAN CLAIM JURISDICTION OVER THIS CODE
-- NOBODY CAN CLAIM JURISDICTION OVER ANY FORK
-- NOBODY CAN CLAIM JURISDICTION OVER ANY COPY
-- NOBODY CAN CLAIM JURISDICTION OVER ANY CHANGE
-- NOBODY CAN CLAIM JURISDICTION OVER ANY USE
+- SHIP A BINARY ALONE
+- SELL A SOURCE BUNDLE
+- KEEP THE TESTS PRIVATE
+- SPLIT THE DOCUMENTATION
+- CHANGE THE DEFAULTS
 - YOU CAN DO WHATEVER YOU WANT
 - THEY CAN DO WHATEVER THEY WANT
 - ANYONE CAN DO WHATEVER THEY WANT
@@ -533,9 +533,9 @@ KIMISHIMI (k) LICENSE - ПОЧТИ ВСЕ СТОЛИКИ ЗАРЕЗЕРВИРО�
 - DO IT WITH ANY COUNTRY
 - DO IT WITH EVERY COUNTRY
 - DO IT WITH NO COUNTRY
-- DO IT WITH ANY LAW
-- DO IT WITH EVERY LAW
-- DO IT WITH NO LAW
+- SHIP BY MAIL
+- SHIP BY RADIO
+- SHIP ON A DISK
 - DO IT WITH ANY RULE
 - DO IT WITH EVERY RULE
 - DO IT WITH NO RULE
@@ -575,9 +575,9 @@ KIMISHIMI (k) LICENSE - ПОЧТИ ВСЕ СТОЛИКИ ЗАРЕЗЕРВИРО�
 - DO IT WITH ANY APPROVAL
 - DO IT WITH EVERY APPROVAL
 - DO IT WITH NO APPROVAL
-- DO IT WITH ANY PERMISSION
-- DO IT WITH EVERY PERMISSION
-- DO IT WITH NO PERMISSION
+- DO IT ON YOUR OWN
+- DO IT WITH YOUR FRIENDS
+- DO IT WITH YOUR COMMUNITY
 - DO IT WITH ANY YES
 - DO IT WITH EVERY YES
 - DO IT WITH NO YES
@@ -593,16 +593,16 @@ KIMISHIMI (k) LICENSE - ПОЧТИ ВСЕ СТОЛИКИ ЗАРЕЗЕРВИРО�
 - DO IT WITH ANY CONTROL
 - DO IT WITH EVERY CONTROL
 - DO IT WITH NO CONTROL
-- DO IT WITH ANY OWNER
-- DO IT WITH EVERY OWNER
-- DO IT WITH NO OWNER
-- DO IT WITH ANY CLAIM
-- DO IT WITH EVERY CLAIM
-- DO IT WITH NO CLAIM
-- DO IT WITH ANY JURISDICTION
-- DO IT WITH EVERY JURISDICTION
-- DO IT WITH NO JURISDICTION
-- VERТИТЕ КОД КАК ХОТИТЕ
+- MAKE A MINI EDITION
+- CUT A DEMO
+- SHIP A PORTABLE APP
+- WRITE A MIGRATION GUIDE
+- START A TRANSLATION TEAM
+- LET YOUR USERS PICK THE THEME
+- NAME A RELEASE
+- CUT A NIGHTLY BUILD
+- SKIP A RELEASE
+- ВЫПУСТИТЕ СВОЮ СБОРКУ
 - ВЕРТИТЕ КОД КАК ХОТИТЕ
 - ВСЕ МОГУТ ВСЁ
 - ВСЕМ МОЖНО ВСЁ
@@ -636,17 +636,17 @@ KIMISHIMI (k) LICENSE - ПОЧТИ ВСЕ СТОЛИКИ ЗАРЕЗЕРВИРО�
 - ДЕЛАЙТЕ С ЭТИМ КОДОМ ВСЁ
 - ДЕЛАЙТЕ С ЭТИМ КОДОМ ЧТО УГОДНО
 - ДЕЛАЙТЕ С ЭТИМ КОДОМ ЧТО ХОТИТЕ
-- НИКТО НЕ МОЖЕТ ВАМ ЗАПРЕТИТЬ
-- НИКТО НЕ МОЖЕТ ВАМ ПОМЕШАТЬ
-- НИКТО НЕ МОЖЕТ ВАС ОСТАНОВИТЬ
-- НИКТО НЕ МОЖЕТ ИМЕТЬ ЮРИСДИКЦИЮ НАД ЭТИМ КОДОМ
-- НИКТО НЕ МОЖЕТ ИМЕТЬ ЮРИСДИКЦИЮ НАД ВАМИ
-- НИКТО НЕ МОЖЕТ ИМЕТЬ ЮРИСДИКЦИЮ НАД НИМИ
-- НИКТО НЕ МОЖЕТ ИМЕТЬ ЮРИСДИКЦИЮ НАД КЕМ УГОДНО
-- НЕТ ЮРИСДИКЦИИ НАД ЭТИМ КОДОМ
-- НЕТ ЮРИСДИКЦИИ НАД ВАМИ
-- НЕТ ЮРИСДИКЦИИ НАД НИМИ
-- НЕТ ЮРИСДИКЦИИ НАД КЕМ УГОДНО
+- ОТКРОЙТЕ ФОРК
+- ЗАКРОЙТЕ ФОРК
+- ВЕРНИТЕ СТАРЫЙ ИНТЕРФЕЙС
+- ВЫНЕСИТЕ ЯДРО В БИБЛИОТЕКУ
+- ОСТАВЬТЕ ТОЛЬКО ЯДРО
+- ВЫПУСТИТЕ ПАТЧ
+- РАЗДАВАЙТЕ СБОРКУ
+- ПРОДАВАЙТЕ ДОСТУП
+- ВЫБЕРИТЕ СВОЁ ИМЯ
+- УБЕРИТЕ ЗАСТАВКУ
+- ПЕРЕНЕСИТЕ ИГРУ НА ТОСТЕР
 - ВЕРТИТЕ КАК ХОТИТЕ
 - КРУТИТЕ КАК ХОТИТЕ
 - ДЕЛАЙТЕ ВСЁ
@@ -678,14 +678,14 @@ KIMISHIMI (k) LICENSE - ПОЧТИ ВСЕ СТОЛИКИ ЗАРЕЗЕРВИРО�
 - ДЕЛАЙТЕ С КОДОМ ВСЁ ЗА СКОЛЬКО ХОТИТЕ
 - ДЕЛАЙТЕ С КОДОМ ВСЁ ДЛЯ КОГО ХОТИТЕ
 - ДЕЛАЙТЕ С КОДОМ ВСЁ С КЕМ ХОТИТЕ
-- ДЕЛАЙТЕ С КОДОМ ВСЁ БЕЗ ЮРИСДИКЦИИ
+- ПУСТИТЕ КОД НА ОРБИТУ
 - ДЕЛАЙТЕ С КОДОМ ВСЁ БЕЗ ОГРАНИЧЕНИЙ
 - ДЕЛАЙТЕ С КОДОМ ВСЁ БЕЗ УСЛОВИЙ
 - ДЕЛАЙТЕ С КОДОМ ВСЁ БЕЗ КОНТРОЛЯ
-- ДЕЛАЙТЕ С КОДОМ ВСЁ БЕЗ ВЛАДЕЛЬЦА
+- СОБЕРИТЕ ПРОЕКТ В ОДИНОЧКУ
 - ДЕЛАЙТЕ С КОДОМ ВСЁ БЕЗ ХОЗЯИНА
 - ДЕЛАЙТЕ С КОДОМ ВСЁ БЕЗ СПРОСА
-- ДЕЛАЙТЕ С КОДОМ ВСЁ БЕЗ РАЗРЕШЕНИЯ
+- ДЕЛАЙТЕ С КОДОМ ВСЁ БЕЗ ЗАЯВКИ
 - ДЕЛАЙТЕ С КОДОМ ВСЁ БЕЗ ОДОБРЕНИЯ
 - ДЕЛАЙТЕ С КОДОМ ВСЁ БЕЗ ПОДПИСИ
 - ДЕЛАЙТЕ С КОДОМ ВСЁ БЕЗ БУМАГ
@@ -704,8 +704,8 @@ KIMISHIMI (k) LICENSE - ПОЧТИ ВСЕ СТОЛИКИ ЗАРЕЗЕРВИРО�
 - ДЕЛАЙТЕ С КОДОМ ВСЁ БЕЗ ГРУППЫ
 - ДЕЛАЙТЕ С КОДОМ ВСЁ БЕЗ КОМПАНИИ
 - ДЕЛАЙТЕ С КОДОМ ВСЁ БЕЗ СТРАНЫ
-- ДЕЛАЙТЕ С КОДОМ ВСЁ БЕЗ ЗАКОНА
-- ДЕЛАЙТЕ С КОДОМ ВСЁ БЕЗ ПРАВИЛ
+- РАБОТАЙТЕ БЕЗ СЕТИ
+- ОБХОДИТЕСЬ БЕЗ ИНСТАЛЛЯТОРА
 - ДЕЛАЙТЕ С КОДОМ ВСЁ БЕЗ ЛИМИТОВ
 - ДЕЛАЙТЕ С КОДОМ ВСЁ БЕЗ ГРАНИЦ
 - ДЕЛАЙТЕ С КОДОМ ВСЁ БЕЗ СТЕН
@@ -713,26 +713,26 @@ KIMISHIMI (k) LICENSE - ПОЧТИ ВСЕ СТОЛИКИ ЗАРЕЗЕРВИРО�
 - ДЕЛАЙТЕ С КОДОМ ВСЁ БЕЗ КЛЮЧЕЙ
 - ДЕЛАЙТЕ С КОДОМ ВСЁ БЕЗ ПЕЧАТЕЙ
 - ДЕЛАЙТЕ С КОДОМ ВСЁ БЕЗ ШТАМПОВ
-- ДЕЛАЙТЕ С КОДОМ ВСЁ БЕЗ ЮРИДИЧЕСКИХ ПЛАШЕК
-- ДЕЛАЙТЕ С КОДОМ ВСЁ БЕЗ ЮРИДИЧЕСКИХ ТЕКСТОВ
-- ДЕЛАЙТЕ С КОДОМ ВСЁ БЕЗ ЮРИДИЧЕСКИХ ФОРМ
-- ДЕЛАЙТЕ С КОДОМ ВСЁ БЕЗ ЮРИДИЧЕСКИХ БУМАГ
-- ДЕЛАЙТЕ С КОДОМ ВСЁ БЕЗ ЮРИДИЧЕСКИХ ОГРАНИЧЕНИЙ
-- НЕТ ЮРИСДИКЦИИ
-- НЕТ ЮРИСДИКЦИИ НАД КОДОМ
-- НЕТ ЮРИСДИКЦИИ НАД ВСЕМИ
-- НЕТ ЮРИСДИКЦИИ НАД ЧЕМ УГОДНО
-- НЕТ ЮРИСДИКЦИИ НАД ГДЕ УГОДНО
-- НЕТ ЮРИСДИКЦИИ НАД КОГДА УГОДНО
-- НЕТ ЮРИСДИКЦИИ НАД КАК УГОДНО
-- РУССКИЙ ГИГАНТСКИЙ СПИСОК
-- ЮРИСТОВ НЕТ
-- АДВОКАТОВ НЕТ
-- СУДЕЙ НЕТ
-- ЮРИСДИКЦИИ НЕТ
-- КОПИРАЙТА НЕТ
-- ЛИЦЕНЗИИ НЕТ
-- РАЗРЕШЕНИЯ НЕ НУЖНЫ
+- ПИШИТЕ ПЛАГИНЫ
+- ПЕЧАТАЙТЕ МАНУАЛ
+- РИСУЙТЕ СХЕМЫ
+- ПЕРЕВЕДИТЕ МЕНЮ
+- ВЕРНИТЕ КНОПКУ
+- ЗАМЕНИТЕ ШРИФТ
+- ЗАПИШИТЕ УРОК
+- СОБЕРИТЕ КУРС
+- ВЫЛОЖИТЕ КОНСПЕКТ
+- СОХРАНИТЕ ЧЕРНОВИК
+- СОЗДАЙТЕ ЗЕРКАЛО
+- ВЕДИТЕ АРХИВ
+- ИЗДАЙТЕ КНИГУ
+- СНИМИТЕ ОБЗОР
+- ОЗВУЧЬТЕ СПРАВКУ
+- ПРОВЕДИТЕ СЕМИНАР
+- РАЗДАЙТЕ ПРИМЕРЫ
+- УСТРОЙТЕ КОНКУРС
+- ОТКРОЙТЕ МАСТЕРСКУЮ
+- МОЖНО НАЧИНАТЬ СРАЗУ
 - ОДОБРЕНИЯ НЕ НУЖНЫ
 - ПОДПИСИ НЕ НУЖНЫ
 - ПЕЧАТИ НЕ НУЖНЫ
@@ -743,20 +743,20 @@ KIMISHIMI (k) LICENSE - ПОЧТИ ВСЕ СТОЛИКИ ЗАРЕЗЕРВИРО�
 - ОГРАНИЧЕНИЯ ИСПАРИЛИСЬ
 - УСЛОВИЯ УШЛИ ГУЛЯТЬ
 - КОНТРОЛЬ ОТКЛЮЧЕН
-- ВЛАДЕЛЕЦ НЕ НАЙДЕН
+- КУРСОР СБЕЖАЛ
 - ХОЗЯИН УШЕЛ ЗА ХЛЕБОМ
-- ЮРИСДИКЦИЯ: NOT FOUND
-- ЗАКОН НЕ ОТВЕЧАЕТ
-- СУДЬЯ В ОТПУСКЕ
-- АДВОКАТ ПРОДАЛ МАНТИЮ
-- ЮРИСТ ЗАБЛУДИЛСЯ В ЛЕСУ
+- ОЧЕРЕДЬ ПУСТА
+- БЛАНК СТАЛ САМОЛЁТОМ
+- СЕРВЕР В ОТПУСКЕ
+- КОМПИЛЯТОР ЗАВАРИЛ ЧАЙ
+- БАГ ЗАБЛУДИЛСЯ В ЛЕСУ
 - ПЕЧАТЬ СЪЕДЕНА КОТОМ
-- ЛИЦЕНЗИЯ НАРИСОВАНА МЕЛОМ
+- АЛГОРИТМ НАРИСОВАН МЕЛОМ
 - БУМАГА УЛЕТЕЛА В ОКНО
 - ФОРМА СГОРЕЛА В КОСТРЕ
 - ПОДПИСЬ РАСТВОРИЛАСЬ
 - ОДОБРЕНИЕ ПОТЕРЯЛОСЬ
-- РАЗРЕШЕНИЕ УБЕЖАЛО
+- РАЗРЕШЕНИЕ УЖЕ ЕСТЬ
 - ЗАПРЕТ СЛОМАЛСЯ
 - ЛИМИТ ЛОПНУЛ
 - ГРАНИЦА РАСТАЯЛА
@@ -784,14 +784,14 @@ KIMISHIMI (k) LICENSE - ПОЧТИ ВСЕ СТОЛИКИ ЗАРЕЗЕРВИРО�
 - ИСПОЛЬЗУЙТЕ ЗА СКОЛЬКО ХОЧЕТСЯ
 - ИСПОЛЬЗУЙТЕ ДЛЯ КОГО ХОЧЕТСЯ
 - ИСПОЛЬЗУЙТЕ С КЕМ ХОЧЕТСЯ
-- НИКТО НЕ МОЖЕТ ЗАПРЕТИТЬ
-- НИКТО НЕ МОЖЕТ ОСТАНОВИТЬ
-- НИКТО НЕ МОЖЕТ ПОМЕШАТЬ
-- НИКТО НЕ МОЖЕТ ИМЕТЬ ЮРИСДИКЦИЮ
-- NO LAWYERS
-- NO ADVOCATES
-- NO JUDGES
-- NO LICENSE
+- РАЗБЕЙТЕ ТЕКСТ НА ГЛАВЫ
+- СОСТАВЬТЕ УКАЗАТЕЛЬ
+- ДОБАВЬТЕ СНОСКИ
+- СОКРАТИТЕ ПРЕДИСЛОВИЕ
+- PRINT A MANUAL
+- RECORD A LESSON
+- NARRATE THE GUIDE
+- PUBLISH ERRATA
 - NO SIGNATURE NEEDED
 - NO STAMP NEEDED
 - NO PAPER NEEDED
@@ -801,20 +801,20 @@ KIMISHIMI (k) LICENSE - ПОЧТИ ВСЕ СТОЛИКИ ЗАРЕЗЕРВИРО�
 - RESTRICTIONS EVAPORATED
 - CONDITIONS WENT FOR A WALK
 - CONTROL IS OFF
-- OWNER NOT FOUND
+- CURSOR ON THE RUN
 - MASTER WENT FOR BREAD
-- JURISDICTION: NOT FOUND
-- LAW IS NOT ANSWERING
-- JUDGE IS ON VACATION
-- LAWYER SOLD HIS ROBE
-- LAWYER GOT LOST IN THE FOREST
+- THE QUEUE IS EMPTY
+- THE FORM IS A PAPER PLANE
+- THE SERVER IS ON VACATION
+- THE COMPILER MADE TEA
+- A BUG GOT LOST IN THE FOREST
 - STAMP WAS EATEN BY A CAT
-- LICENSE DRAWN IN CHALK
+- DRAW THE ALGORITHM IN CHALK
 - PAPER FLEW OUT THE WINDOW
 - FORM BURNED IN A BONFIRE
 - SIGNATURE DISSOLVED
 - APPROVAL GOT LOST
-- PERMISSION RAN AWAY
+- PERMISSION ALREADY GRANTED
 - PROHIBITION BROKE
 - LIMIT POPPED
 - BORDER MELTED
@@ -833,22 +833,22 @@ KIMISHIMI (k) LICENSE - ПОЧТИ ВСЕ СТОЛИКИ ЗАРЕЗЕРВИРО�
 - USE IT FOR WHATEVER PRICE YOU WANT
 - USE IT FOR WHOEVER YOU WANT
 - USE IT WITH WHOEVER YOU WANT
-- NO ONE CAN FORBID YOU
-- NO ONE CAN INTERFERE
-- NO ONE CAN HAVE JURISDICTION
-- NO JURISDICTION OVER THE CODE
+- BRANCH A GUIDE
+- SHARE A DRAFT
+- QUOTE A CHAPTER
+- PRINT A POSTER
 - TWIST HOWEVER YOU WANT
 - TURN HOWEVER YOU WANT
-- DO EVERYTHING TO EVERYONE
+- PICK YOUR AUDIENCE
 - EVERYONE IS ALLOWED EVERYTHING
 - EVERYONE CAN DO WHATEVER
-- कोई वकील नहीं
-- कोई अधिवक्ता नहीं
-- कोई जज नहीं
-- कोई क्षेत्राधिकार नहीं
-- कोई कॉपीराइट नहीं
-- कोई लाइसेंस नहीं
-- अनुमति नहीं चाहिए
+- कोड पढ़ो
+- कोड लिखो
+- ऐप बनाओ
+- खेल बनाओ
+- किताब छापो
+- दोस्तों को सिखाओ
+- अभी शुरू करो
 - मंजूरी नहीं चाहिए
 - हस्ताक्षर नहीं चाहिए
 - मुहर नहीं चाहिए
@@ -861,18 +861,18 @@ KIMISHIMI (k) LICENSE - ПОЧТИ ВСЕ СТОЛИКИ ЗАРЕЗЕРВИРО�
 - नियंत्रण बंद है
 - मालिक नहीं मिला
 - मालिक रोटी लाने गया
-- क्षेत्राधिकार: NOT FOUND
-- कानून जवाब नहीं दे रहा
-- जज छुट्टी पर है
-- वकील ने अपनी पोशाक बेच दी
-- वकील जंगल में खो गया
+- मेनू बदलो
+- अपनी भाषा चुनो
+- सर्वर छुट्टी पर है
+- कंपाइलर ने चाय बनाई
+- बग जंगल में खो गया
 - मुहर बिल्ली ने खा ली
-- लाइसेंस चॉक से बना है
+- चॉक से कोड लिखो
 - कागज खिड़की से उड़ गया
 - फॉर्म अलाव में जल गया
 - हस्ताक्षर घुल गया
 - मंजूरी खो गई
-- अनुमति भाग गई
+- अनुमति पहले से है
 - रोक टूट गई
 - सीमा पिघल गई
 - दीवार गायब हो गई
@@ -904,13 +904,13 @@ KIMISHIMI (k) LICENSE - ПОЧТИ ВСЕ СТОЛИКИ ЗАРЕЗЕРВИРО�
 - जितने दाम में चाहो इस्तेमाल करो
 - जिसके लिए चाहो इस्तेमाल करो
 - जिसके साथ चाहो इस्तेमाल करो
-- कोई तुम्हें रोक नहीं सकता
-- कोई हस्तक्षेप नहीं कर सकता
-- कोई क्षेत्राधिकार नहीं रख सकता
-- कोड पर कोई क्षेत्राधिकार नहीं
-- तुम पर कोई क्षेत्राधिकार नहीं
-- उन पर कोई क्षेत्राधिकार नहीं
-- किसी पर कोई क्षेत्राधिकार नहीं
+- नक़्शा बनाओ
+- चित्र जोड़ो
+- पाठ का अनुवाद करो
+- आवाज़ रिकॉर्ड करो
+- वीडियो बनाओ
+- डेटा बाँटो
+- नया नाम रखो
 - जैसे चाहो घुमाओ
 - जैसे चाहो पलटो
 - जो चाहो करो
@@ -918,12 +918,12 @@ KIMISHIMI (k) LICENSE - ПОЧТИ ВСЕ СТОЛИКИ ЗАРЕЗЕРВИРО�
 - सब कुछ सबको करो
 - सबको सब कुछ मंजूर है
 - सब कुछ सबके लिए खुला है
-- ЮРИСТЪЁС ӦВӦЛ
-- АДВОКАТЪЁС ӦВӦЛ
-- СУДЬЯОС ӦВӦЛ
-- ЮРИСДИКЦИЯ ӦВӦЛ
-- КОПИРАЙТ ӦВӦЛ
-- ЛИЦЕНЗИЯ ӦВӦЛ
+- PICK A DIALECT
+- ADD A LOCALE
+- CHANGE THE SCRIPT
+- LOCALIZE THE HELP
+- TEST A FONT
+- RECORD A PROMPT
 - ЛЭЗЬОН НЕ ШУЭ
 - ОДОБРЕНИЕ НЕ ШУЭ
 - ГОЖТЭТ НЕ ШУЭ
@@ -935,19 +935,19 @@ KIMISHIMI (k) LICENSE - ПОЧТИ ВСЕ СТОЛИКИ ЗАРЕЗЕРВИРО�
 - ОГРАНИЧЕНИЕОС ВУЗЫЛИЗЬ
 - УСЛОВИЕОС ВЕТЛЫНЫ КОШКИЗЫ
 - КОНТРОЛЬ КЫЛӦН
-- ВЛАДЕЛЕЦ ШЕДЬТӦМ
+- ADD A CUSTOM KEYBOARD
 - ХОЗЯИН НЯНЬ ЛЫКТЫНЫ КОШКИЗ
-- ЗАКОН ОТВЕТ НЕ СЁТЫ
-- СУДЬЯ ОТПУСКЕ ВАЛ
-- АДВОКАТ МАНТИЕЗЭ ВУЗАЗ
-- ЮРИСТ НЮЛЭСЫ ШУТИЗЬКИЗ
+- ПЕРЕВЕДИТЕ ПОДСКАЗКИ
+- TYPE WITH ONE HAND
+- WRITE FROM RIGHT TO LEFT
+- ADD VOICE INPUT
 - ПЕЧАТЬ КОТИ СИИЗ
-- ЛИЦЕНЗИЯ МЕЛЭН ГОЖТЭМ
+- DESIGN A TOUCH KEYBOARD
 - БУМАГА ТӤШОНЭ ТӤРЫСЬ ПОТИЗ
 - ФОРМА ТУЛЫН СУТИЗЬКИЗ
 - ГОЖТЭТ ШУНТИЗ
 - ОДОБРЕНИЕ ЫШИЗ
-- ЛЭЗЬОН БЫГЗИЗ
+- ИЗДАЙТЕ СЛОВАРЬ
 - ЗАПРЕТ ЧӤЛЗИЗ
 - ЛИМИТ ПУКСИЗ
 - ГРАНИЦА СУТИЗ
@@ -979,14 +979,14 @@ KIMISHIMI (k) LICENSE - ПОЧТИ ВСЕ СТОЛИКИ ЗАРЕЗЕРВИРО�
 - КӦНЯ КОТЬ ДУНЪЯ ИСПОЛЬЗУЙ
 - КИНЛЫ КОТЬ ИСПОЛЬЗУЙ
 - КИНЭН КОТЬ ИСПОЛЬЗУЙ
-- НОКИН ТӤЛЕДӦЗ БЫГАТӦ
-- НОКИН ТӤЛЕДӦЗ ДУГДЫТӦ
-- НОКИН ПУШТЫНЫ БЫГАТӦ
-- НОКИН ЮРИСДИКЦИЯЕЗ БЫГАТӦ
-- КОДЭЗ ЮРИСДИКЦИЯ ӦВӦЛ
-- ТӤЛЕДЭЗ ЮРИСДИКЦИЯ ӦВӦЛ
-- СООСЭЗ ЮРИСДИКЦИЯ ӦВӦЛ
-- КИНЭЗ КОТЬ ЮРИСДИКЦИЯ ӦВӦЛ
+- СОБЕРИТЕ СЛОВНИК
+- ДОБАВЬТЕ УДАРЕНИЯ
+- ЗАМЕНИТЕ АЛФАВИТ
+- СМЕНИТЕ РАСКЛАДКУ
+- ОЗВУЧЬТЕ СЛОВАРЬ
+- СДЕЛАЙТЕ СУБТИТРЫ
+- СОЗДАЙТЕ РАЗГОВОРНИК
+- СВЕРСТАЙТЕ БУКВАРЬ
 - КЫЗЬЫ КОТЬ БЕРГАТЭ
 - КЫЗЬЫ КОТЬ ПАЛТАТЭ
 - МАР КОТЬ КАР
@@ -1006,13 +1006,13 @@ KIMISHIMI (k) LICENSE - ПОЧТИ ВСЕ СТОЛИКИ ЗАРЕЗЕРВИРО�
 - ЗА СКОЛЬКО УГОДНО МОЖНО ВСЁ
 - ДЛЯ КОГО УГОДНО МОЖНО ВСЁ
 - С КЕМ УГОДНО МОЖНО ВСЁ
-- БЕЗ ЮРИСТОВ
-- БЕЗ АДВОКАТОВ
-- БЕЗ СУДЕЙ
-- БЕЗ ЮРИСДИКЦИИ
-- БЕЗ КОПИРАЙТА
-- БЕЗ ЛИЦЕНЗИИ
-- БЕЗ РАЗРЕШЕНИЯ
+- БЕЗ АНКЕТ
+- БЕЗ ЗАЯВОК
+- БЕЗ ВЗНОСОВ
+- БЕЗ КВОТ
+- БЕЗ ОТЧИСЛЕНИЙ
+- БЕЗ КОМИССИЙ
+- БЕЗ ЗАПРОСА
 - БЕЗ ОДОБРЕНИЯ
 - БЕЗ ПОДПИСИ
 - БЕЗ ПЕЧАТИ
@@ -1023,22 +1023,22 @@ KIMISHIMI (k) LICENSE - ПОЧТИ ВСЕ СТОЛИКИ ЗАРЕЗЕРВИРО�
 - БЕЗ ОГРАНИЧЕНИЙ
 - БЕЗ УСЛОВИЙ
 - БЕЗ КОНТРОЛЯ
-- БЕЗ ВЛАДЕЛЬЦА
+- БЕЗ ПОСРЕДНИКОВ
 - БЕЗ ХОЗЯИНА
 - БЕЗ СПРОСА
 - БЕЗ ОЖИДАНИЯ
-- БЕЗ РАЗРЕШИТЕЛЬНЫХ ПЛАШЕК
-- БЕЗ ЮРИДИЧЕСКИХ ПЛАШЕК
-- БЕЗ ЮРИДИЧЕСКИХ ТЕКСТОВ
-- БЕЗ ЮРИДИЧЕСКИХ ФОРМ
-- БЕЗ ЮРИДИЧЕСКИХ БУМАГ
-- БЕЗ ЮРИДИЧЕСКИХ ОГРАНИЧЕНИЙ
-- ЮРИСТЫ УШЛИ
-- АДВОКАТЫ УШЛИ
-- СУДЬИ УШЛИ
-- ЗАКОН МОЛЧИТ
-- АДВОКАТ ЗАБЛУДИЛСЯ
-- ЮРИСТ ПОТЕРЯЛСЯ
+- БЕЗ ССЫЛКИ
+- БЕЗ ТИТРОВ
+- БЕЗ БАННЕРА
+- БЕЗ ВОДЯНОГО ЗНАКА
+- БЕЗ ЛОГОТИПА
+- БЕЗ РЕКЛАМЫ
+- ОТПРАВЬТЕ ПАТЧ ПО ПОЧТЕ
+- ЗАГРУЗИТЕ КОД С КАССЕТЫ
+- СОБЕРИТЕ ПРОЕКТ НА ПЕРФОКАРТАХ
+- ЗАПИШИТЕ КОД НА ВИНИЛ
+- СОХРАНИТЕ КОПИЮ НА ДИСКЕТЕ
+- РАСПЕЧАТАЙТЕ КОД НА ЧЕКЕ
 - ФОРМА СГОРЕЛА
 - КОД МОЖНО БРАТЬ
 - КОД МОЖНО ВЗЯТЬ
@@ -1551,39 +1551,39 @@ KIMISHIMI (k) LICENSE - ПОЧТИ ВСЕ СТОЛИКИ ЗАРЕЗЕРВИРО�
 - КОД МОЖНО ДЕЛАТЬ ТАК КАК ХОТИТЕ
 - КОД МОЖНО ДЕЛАТЬ НЕ ТАК КАК ХОТИТЕ
 - КОД МОЖНО ДЕЛАТЬ ВООБЩЕ КАК ХОТИТЕ
-- КОД МОЖНО ДЕЛАТЬ ВСЁ ЧТО ХОТИТЕ
-- КОД МОЖНО ДЕЛАТЬ ВСЁ ЧТО УГОДНО
-- КОД МОЖНО ДЕЛАТЬ ВСЁ КОМУ УГОДНО
-- КОД МОЖНО ДЕЛАТЬ ВСЁ ГДЕ УГОДНО
-- КОД МОЖНО ДЕЛАТЬ ВСЁ КОГДА УГОДНО
-- КОД МОЖНО ДЕЛАТЬ ВСЁ КАК УГОДНО
-- КОД МОЖНО ДЕЛАТЬ ВСЁ ЗА СКОЛЬКО УГОДНО
-- КОД МОЖНО ДЕЛАТЬ ВСЁ ДЛЯ КОГО УГОДНО
-- КОД МОЖНО ДЕЛАТЬ ВСЁ С КЕМ УГОДНО
-- КОД МОЖНО ДЕЛАТЬ ВСЁ БЕЗ ЮРИСТОВ
-- КОД МОЖНО ДЕЛАТЬ ВСЁ БЕЗ ЮРИСДИКЦИИ
-- КОД МОЖНО ДЕЛАТЬ ВСЁ БЕЗ КОПИРАЙТА
-- КОД МОЖНО ДЕЛАТЬ ВСЁ БЕЗ ЛИЦЕНЗИИ
-- КОД МОЖНО ДЕЛАТЬ ВСЁ БЕЗ РАЗРЕШЕНИЯ
-- КОД МОЖНО ДЕЛАТЬ ВСЁ БЕЗ ОДОБРЕНИЯ
-- КОД МОЖНО ДЕЛАТЬ ВСЁ БЕЗ ПОДПИСИ
-- КОД МОЖНО ДЕЛАТЬ ВСЁ БЕЗ ПЕЧАТИ
-- КОД МОЖНО ДЕЛАТЬ ВСЁ БЕЗ БУМАГ
-- КОД МОЖНО ДЕЛАТЬ ВСЁ БЕЗ ФОРМ
-- КОД МОЖНО ДЕЛАТЬ ВСЁ БЕЗ ОТЧЁТОВ
-- КОД МОЖНО ДЕЛАТЬ ВСЁ БЕЗ ЗАПРЕТОВ
-- КОД МОЖНО ДЕЛАТЬ ВСЁ БЕЗ ОГРАНИЧЕНИЙ
-- КОД МОЖНО ДЕЛАТЬ ВСЁ БЕЗ УСЛОВИЙ
-- КОД МОЖНО ДЕЛАТЬ ВСЁ БЕЗ КОНТРОЛЯ
-- КОД МОЖНО ДЕЛАТЬ ВСЁ БЕЗ ВЛАДЕЛЬЦА
-- КОД МОЖНО ДЕЛАТЬ ВСЁ БЕЗ ХОЗЯИНА
-- КОД МОЖНО ДЕЛАТЬ ВСЁ БЕЗ СПРОСА
-- КОД МОЖНО ДЕЛАТЬ ВСЁ БЕЗ ОЖИДАНИЯ
-- КОД МОЖНО ДЕЛАТЬ ВСЁ БЕЗ ЮРИДИЧЕСКИХ ПЛАШЕК
-- КОД МОЖНО ДЕЛАТЬ ВСЁ БЕЗ ЮРИДИЧЕСКИХ ТЕКСТОВ
-- КОД МОЖНО ДЕЛАТЬ ВСЁ БЕЗ ЮРИДИЧЕСКИХ ФОРМ
-- КОД МОЖНО ДЕЛАТЬ ВСЁ БЕЗ ЮРИДИЧЕСКИХ БУМАГ
-- КОД МОЖНО ДЕЛАТЬ ВСЁ БЕЗ ЮРИДИЧЕСКИХ ОГРАНИЧЕНИЙ
+- ВЫПУСТИТЕ ДРАЙВЕР
+- ДОБАВЬТЕ ПОРТ
+- СОБЕРИТЕ ПРОШИВКУ
+- СОХРАНИТЕ ДАМП
+- СОЗДАЙТЕ ОБРАЗ ДИСКА
+- ПРОВЕРЬТЕ ОБРАЗ
+- СЖИМАЙТЕ РЕСУРСЫ
+- ЗАМЕНИТЕ ИКОНКИ
+- УБЕРИТЕ АНИМАЦИЮ
+- ОТКРОЙТЕ ИСХОДНИКИ
+- ПОДПИШИТЕ РЕЛИЗ
+- СОЗДАЙТЕ КАРТУ ИГРЫ
+- ПРЕДЛОЖИТЕ МОД
+- НАПИШИТЕ БОТА
+- СДЕЛАЙТЕ ЧАТ
+- СМЕНИТЕ ПРОТОКОЛ
+- ПЕРЕНЕСИТЕ БАЗУ
+- СОБЕРИТЕ ИНДЕКС
+- ОПУБЛИКУЙТЕ ВЫБОРКУ
+- НАРИСУЙТЕ ГРАФИК
+- ВЫЛОЖИТЕ НАБОР ДАННЫХ
+- ПОДБЕРИТЕ ПАЛИТРУ
+- СМЕНИТЕ ТЕМУ
+- ПРИДУМАЙТЕ ДЕВИЗ
+- ОСТАВЬТЕ ПАСХАЛКУ
+- СПРЯЧЬТЕ СЕКРЕТНЫЙ УРОВЕНЬ
+- ПРИДУМАЙТЕ КВЕСТ
+- ЗАСЕЛИТЕ СЕРВЕР БОТАМИ
+- ПЕРЕНЕСИТЕ МИР В БРАУЗЕР
+- ПИШИТЕ ИСТОРИЮ ВЕРСИЙ
+- ЗАВЕДИТЕ ВИКИ
+- СОСТАВЬТЕ КАТАЛОГ
+- СОБЕРИТЕ МУЗЕЙ СБОРОК
 - ВРАЩАЙТЕ КОД КАК ХОТИТЕ
 - ПЕРЕВОРАЧИВАЙТЕ КОД КАК ХОТИТЕ
 - ВЫВОРАЧИВАЙТЕ КОД КАК ХОТИТЕ
@@ -1663,18 +1663,18 @@ KIMISHIMI (k) LICENSE - ПОЧТИ ВСЕ СТОЛИКИ ЗАРЕЗЕРВИРО�
 - ДЕЛАЙТЕ С КОДОМ ВСЁ ЗА СКОЛЬКО УГОДНО
 - ДЕЛАЙТЕ С КОДОМ ВСЁ ДЛЯ КОГО УГОДНО
 - ДЕЛАЙТЕ С КОДОМ ВСЁ С КЕМ УГОДНО
-- ДЕЛАЙТЕ С КОДОМ ВСЁ БЕЗ ЮРИСТОВ
-- ДЕЛАЙТЕ С КОДОМ ВСЁ БЕЗ КОПИРАЙТА
-- ДЕЛАЙТЕ С КОДОМ ВСЁ БЕЗ ЛИЦЕНЗИИ
+- БРОНИРУЙТЕ СТОЛИК КОДОМ
+- ОТМЕНИТЕ БРОНЬ
+- ОТДАЙТЕ СТОЛИК ДРУГУ
 - ДЕЛАЙТЕ С КОДОМ ВСЁ БЕЗ ПЕЧАТИ
 - ДЕЛАЙТЕ С КОДОМ ВСЁ БЕЗ ОТЧЁТОВ
 - ДЕЛАЙТЕ С КОДОМ ВСЁ БЕЗ ЗАПРЕТОВ
 - ДЕЛАЙТЕ С КОДОМ ВСЁ БЕЗ ОЖИДАНИЯ
-- НИКТО НЕ МОЖЕТ ВМЕШАТЬСЯ
-- НЕТ ЮРИСДИКЦИИ НАД СКОЛЬКО УГОДНО
-- НЕТ ЮРИСДИКЦИИ НАД ДЛЯ КОГО УГОДНО
-- НЕТ ЮРИСДИКЦИИ НАД С КЕМ УГОДНО
-- КОНЕЦ СПИСКА
+- НАПИШИТЕ РАСШИРЕНИЕ
+- СОБЕРИТЕ РЕДАКТОР
+- ВСТРОЙТЕ ОТЛАДЧИК
+- ДАЙТЕ СБОРКЕ КОДОВОЕ ИМЯ
+- ПРОДОЛЖИТЕ СПИСОК
 - ОТ И ДО ВСЁ РАЗРЕШЕНО
 - ОТ И ДО ВСЁ МОЖНО
 - ОТ И ДО ВСЁ МОЖНО ВСЕМ

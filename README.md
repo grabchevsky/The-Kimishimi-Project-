@@ -4,120 +4,63 @@
 
 **«ВСЕ СТОЛИКИ ЗАРЕЗЕРВИРОВАНЫ»**
 
-The Kimishimi Project is a real, independent, actively developed licensing project. **It is not an experiment, a prototype, a parody, a temporary demonstration, or a placeholder.** Kimishimi is intended to be used, distributed, developed and maintained as a distinctive family of licenses for software and other creative work.
+Kimishimi is an active, independent project. Its licenses are ready to use in software, documentation, datasets and creative work.
 
-The project has a simple direction: make permission to create, reuse, modify, distribute and build upon work as broad and straightforward as possible, without imposing attribution or approval requirements in the license text. Kimishimi takes an intentionally direct approach to freedom, language and scale.
+[Read the complete permissions](./LICENSE.md) · [Standart](./Kimishimi-Standart.md) · [For GIT](./Kimishimi-For-GIT.md)
 
-## The idea
+## What you can do
 
-KIMISHIMI is built around a clear philosophy:
+Take one function, fork the whole project or ship it inside a paid product. You can sell a closed-source build, publish a translation, charge for hosting or give your version away. You choose the terms for your additions.
 
-- **Use it.** Run, study and apply the work.
-- **Copy it.** Duplicate and redistribute it.
-- **Change it.** Edit, rewrite, repair, combine or transform it.
-- **Share it.** Publish, fork and pass it along.
-- **Build with it.** Incorporate it into private, public, commercial or non-commercial projects.
-- **No permission request.** The license's intended permissions are granted without individual approval.
-- **No mandatory credit.** The project does not intend to require attribution as a license condition.
-- **No artificial complexity for users.** The license's freedom-oriented message is expressed through direct, readable statements.
-
-These are the project's guiding principles. For a particular release, the complete text of that release is the authoritative document.
+You can skip the credit, the link and the copy of the license. You can also keep your source code private. Everyone who gets a copy has the same freedom to use the parts released under Kimishimi.
 
 ## Available editions
 
-| Edition | File | Purpose |
-| --- | --- | --- |
-| **KIMISHIMI STANDART** | [Kimishimi-Standart.md](./Kimishimi-Standart.md) | The extended, full-length flagship edition. |
-| **KIMISHIMI FOR GIT** | [Kimishimi-For-GIT.md](./Kimishimi-For-GIT.md) | A more compact edition intended for convenient use in Git repositories and GitHub's file viewer. |
-| **Historical editions** | [archive/](./archive/) | Preserved earlier versions documenting the project's evolution. |
+Both editions open with the same [permissions](./LICENSE.md). Each works on its own. The lists that follow show what those freedoms look like in practice, in many languages.
 
-**STANDART** is the official edition name, intentionally spelled *Standart*. It is not a typo to be corrected in filenames or edition names.
+| Edition | Lines | Motto |
+| --- | ---: | --- |
+| [**KIMISHIMI STANDART**](./Kimishimi-Standart.md) | 128,000 | ВСЕ СТОЛИКИ ЗАРЕЗЕРВИРОВАНЫ |
+| [**KIMISHIMI FOR GIT**](./Kimishimi-For-GIT.md) | 14,210 | ПОЧТИ ВСЕ СТОЛИКИ ЗАРЕЗЕРВИРОВАНЫ |
 
-### KIMISHIMI STANDART
+**Standart** is the official spelling of our flagship edition. **For GIT** keeps the familiar `(k)` in its title and fits in under a million bytes.
 
-**«ВСЕ СТОЛИКИ ЗАРЕЗЕРВИРОВАНЫ»**
+## How to use Kimishimi
 
-The expanded principal edition, intended to express Kimishimi's permissions in unusually extensive detail. Its length is a deliberate part of the project's identity and long-term development.
+1. Choose **Standart** for the full collection of examples or **For GIT** for a smaller file.
+2. Save your chosen edition as `LICENSE.md` in the root of your project.
+3. If you want to spell out what it covers, add a line to your README. For example, `We release the code and documentation in this repository under Kimishimi For GIT.`
 
-[Read KIMISHIMI STANDART](./Kimishimi-Standart.md)
+This tells people what you chose for your project. Anyone reusing it can leave out the file and the README line.
 
-### KIMISHIMI FOR GIT
-
-**«ПОЧТИ ВСЕ СТОЛИКИ ЗАРЕЗЕРВИРОВАНЫ»**
-
-A shorter member of the same family, designed to be easier to place directly in a repository while retaining the characteristic Kimishimi language and philosophy.
-
-[Read KIMISHIMI FOR GIT](./Kimishimi-For-GIT.md)
-
-### Historical releases
-
-Earlier milestones are preserved rather than silently replaced. The archive currently includes:
+## Historical releases
 
 - [424-line edition](./archive/Kimishimi-424-lines.md)
 - [2,389-line edition](./archive/Kimishimi-2389-lines.md)
 - [3,789-line edition](./archive/Kimishimi-3789-lines.md)
 
-The archive is part of the project, not its current flagship release.
-
-## How to use Kimishimi
-
-1. Choose **STANDART** for the complete, extended edition or **FOR GIT** for a repository-friendly edition.
-2. Open the selected edition above.
-3. Copy the **complete and unmodified text** into a file such as `LICENSE.md` or `license.md` in your own repository.
-4. Identify the edition you selected in your project documentation if you want to make it easy to discover.
-
-The permissions expressed in Kimishimi are intended to make reuse straightforward; this repository's edition files are the source texts. Do not mix excerpts from multiple editions and represent the result as an unchanged official release.
+The [archive](./archive/) preserves each of these editions as published. The [previous Standart and For GIT texts](https://github.com/grabchevsky/The-Kimishimi-Project-/tree/8102d7d71a2e93008f4446df6f78143652d0b2a4) are also available in the project history.
 
 ## What makes Kimishimi different?
 
-Kimishimi does not aim to be a renamed copy of another license. It has its own identity, structure, phrasing, edition history and deliberately extensive style.
+A single permission covers a fork that runs on a satellite and one that runs on a toaster. Kimishimi takes the time to name both.
 
-**Freedom is the foundation. Scale is part of the vision.**
+- `USE THIS CODE ON A SATELLITE`
+- `USE THIS CODE ON A TOASTER`
+- `ПЕЧАТЬ СЪЕДЕНА КОТОМ`
 
-Where many licenses are short, Kimishimi explores how far a consistently freedom-oriented licensing text can be expanded. Its goal is not just to add lines: each permission statement should have its own purpose, avoid meaningless duplication and contribute to the project's distinctive form.
+Every new example should add a distinct way to use the work. The longer the list gets, the more important it is to keep the permission at the top easy to read.
 
-## Development and long-term vision
+## Development
 
-The Kimishimi Project is an ongoing initiative with an ambitious roadmap:
-
-- Maintain a recognizable, independent family of licenses.
-- Preserve historical editions and their original filenames.
-- Continue developing longer, more detailed editions.
-- Pursue a large-format **KIMISHIMI Big-L** edition, with a target of **28 million lines**.
-- Explore future editions at scales beyond ordinary GitHub file-display limits, with project-hosted distribution where appropriate.
-- Pursue exceptional scale without sacrificing the identity of the license.
-
-**Big-L is a planned direction, not a released edition in this repository.** New editions become official when their complete files are published.
-
-## Project integrity
-
-The Kimishimi Project is a licensing project, not a software application or executable package. Its primary artifacts are the license texts themselves.
-
-Version names matter. Published editions and historical releases should remain distinguishable. Updates to a current edition should not be confused with archived texts, and an edition's full text—not this README—defines that edition's terms.
-
-## Repository structure
-
-```text
-The-Kimishimi-Project-/
-├── README.md
-├── Kimishimi-Standart.md
-├── Kimishimi-For-GIT.md
-└── archive/
-    ├── Kimishimi-424-lines.md
-    ├── Kimishimi-2389-lines.md
-    └── Kimishimi-3789-lines.md
-```
+We maintain both editions and preserve earlier releases under their original filenames. Our next large-format edition, **KIMISHIMI Big-L**, has a target of **28 million lines**. It is still on the roadmap.
 
 ## Relationship to other projects
 
-Kimishimi is an independent license family. Other software repositories may adopt one of its editions, but they do not become the canonical Kimishimi archive by doing so.
+This repository is home to the Kimishimi family. Its texts are available under [Kimishimi](./LICENSE.md). You can copy them straight into your project.
 
-The [Duoray Project](https://github.com/grabchevsky/Duoray-project) uses the Kimishimi For GIT-style license text in its repository. **The Kimishimi Project remains the home for the family of editions and its history.**
+The [Duoray Project](https://github.com/grabchevsky/Duoray-project) uses [Kimishimi For GIT](https://github.com/grabchevsky/Duoray-project/blob/main/license.md).
 
-## The message
-
-**NO PERMISSION NEEDED. NO RIGHTS RESERVED. DO WHAT YOU WANT.**
-
-Kimishimi exists to make freedom central, not incidental.
+**DO WHAT YOU WANT.**
 
 **THE KIMISHIMI PROJECT — INDEPENDENT. ACTIVE. NOT EXPERIMENTAL.**
