@@ -4,7 +4,7 @@
 
 **«ВСЕ СТОЛИКИ ЗАРЕЗЕРВИРОВАНЫ»**
 
-Kimishimi is an active, independent project. Its licenses are ready to use in software, documentation, datasets and creative work.
+The current release is **v11**. Kimishimi is an active, independent project. Its licenses are ready to use in software, documentation, datasets and creative work.
 
 [Read the complete permissions](./LICENSE.md) · [Standart](./Kimishimi-Standart.md) · [For GIT](./Kimishimi-For-GIT.md)
 
@@ -12,7 +12,7 @@ Kimishimi is an active, independent project. Its licenses are ready to use in so
 
 Take one function, fork the whole project or ship it inside a paid product. You can sell a closed-source build, publish a translation, charge for hosting or give your version away. You choose the terms for your additions.
 
-You can skip the credit, the link and the copy of the license. You can also keep your source code private. Everyone who gets a copy has the same freedom to use the parts released under Kimishimi.
+You can stay anonymous, skip the credit and keep your source code private. You can leave out links, notices and the license file. Kimishimi requires no account, report, signature or payment. Using the work gives us no claim to a share of your additions, outputs or revenue.
 
 ## The author is just another user
 
@@ -24,7 +24,13 @@ An author can be wrong. You can say so, take the code in a direction they hate, 
 
 Say a company puts a Kimishimi library in a paid app and ships the app without the license file. You still get permission directly from the people who released the library. You can take that library, change it and ship it on terms you choose. The company chooses how to license its own additions. You choose how to license yours.
 
-You can use Kimishimi on its own or choose another license for the original parts. You can switch later. That choice leaves everyone else’s Kimishimi permissions intact.
+You can use the original parts under Kimishimi or choose one or several other licenses at once. You can change your choice later. If one permission ends or fails, the others stand. Everyone else keeps their own Kimishimi permissions.
+
+## If a release disappears
+
+You can keep a mirror online, restore the last release or continue a fork after the original project closes. We promise never to use our rights to block, remove or demonetize a permitted use. If we make such a request, we will withdraw it.
+
+## Public domain and patents
 
 Each contributor dedicates their work to the public domain wherever possible. Where rights remain, the same freedoms apply. Each permission stands on its own, extends to rights the contributor acquires later and stays in place when those rights change hands.
 
@@ -50,6 +56,8 @@ Both editions open with the same [permissions](./LICENSE.md). Each works on its 
 This tells people what you chose for your project. Anyone reusing it can leave out the file and the README line.
 
 ## Historical releases
+
+[v10](./archive/LICENSE/2026-12-30-37f460fd1004.md) introduced independent license choice. **v11** makes simultaneous use explicit and adds the promise to withdraw mistaken takedown requests.
 
 [Browse the complete archive](./archive/README.md) for every earlier text, including the shared permissions and the originals from Duoray.
 
