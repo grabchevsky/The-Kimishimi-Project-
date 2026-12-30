@@ -20,9 +20,15 @@ Authorship gives you no patent rights under Kimishimi, no veto and no right to d
 
 An author can be wrong. You can say so, take the code in a direction they hate, and sell your version without putting their name on it. You never need their approval.
 
-Take the whole work or any piece of it. Choose your own terms. Every recipient keeps the same freedom over the parts released under Kimishimi, even if the license file disappears.
+## Every recipient chooses independently
 
-The people and organizations releasing work under Kimishimi dedicate their contributions to the public domain wherever possible. They give everyone the same permissions wherever rights remain. For the patent claims they can license that cover their contributions, the same freedom extends to independent implementations, even during a patent dispute.
+Say a company puts a Kimishimi library in a paid app and ships the app without the license file. You still get permission directly from the people who released the library. You can take that library, change it and ship it on terms you choose. The company chooses how to license its own additions. You choose how to license yours.
+
+You can use Kimishimi on its own or choose another license for the original parts. You can switch later. That choice leaves everyone else’s Kimishimi permissions intact.
+
+Each contributor dedicates their work to the public domain wherever possible. Where rights remain, the same freedoms apply. Each permission stands on its own, extends to rights the contributor acquires later and stays in place when those rights change hands.
+
+The patent grant covers the parts you use, changes you make and independent implementations, on their own or in combination. It applies to patent claims the contributor can license that cover their contribution alone or as released with the work. The grant lasts for the life of each patent, even if you file a patent claim yourself.
 
 ## Available editions
 
@@ -52,7 +58,7 @@ This tells people what you chose for your project. Anyone reusing it can leave o
 - [3,789-line edition](./archive/Kimishimi-3789-lines.md)
 - [128,000-line Duoray edition](./archive/Kimishimi-128000-lines.md)
 
-The [archive](./archive/) preserves each of these editions as published. The [previous Standart and For GIT texts](https://github.com/grabchevsky/The-Kimishimi-Project-/tree/8102d7d71a2e93008f4446df6f78143652d0b2a4) are also available in the project history.
+The [archive](./archive/) preserves each of these editions as published. The [previous Standart and For GIT texts](https://github.com/grabchevsky/The-Kimishimi-Project-/tree/4b88a33cc22e8b803438fecab7f6385bc9b5bf0d) are also available in the project history.
 
 ## What makes Kimishimi different?
 

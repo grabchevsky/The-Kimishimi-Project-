@@ -8,6 +8,9 @@ Each link opens the exact text as published. Identical copies share one entry. T
 
 | Published (UTC) | Text | Bytes | Source |
 | --- | --- | ---: | --- |
+| 2026-12-30 18:08:53 | [Standart](./Kimishimi-Standart/2026-12-30-4b88a33cc22e.md) | 11,565,256 | [TKP `4b88a33c`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/4b88a33cc22e8b803438fecab7f6385bc9b5bf0d) |
+| 2026-12-30 18:08:53 | [For GIT](./Kimishimi-For-GIT/2026-12-30-4b88a33cc22e.md) | 999,891 | [TKP `4b88a33c`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/4b88a33cc22e8b803438fecab7f6385bc9b5bf0d) · [Duoray `79a31a3f`](https://github.com/grabchevsky/Duoray-project/commit/79a31a3f1e7c50ba259dba20c06ec2a84803d9266eee965dadcb1d159ef0fea8) |
+| 2026-12-30 18:08:53 | [Permissions](./LICENSE/2026-12-30-4b88a33cc22e.md) | 3,033 | [TKP `4b88a33c`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/4b88a33cc22e8b803438fecab7f6385bc9b5bf0d) |
 | 2026-12-30 17:58:00 | [Standart](./Kimishimi-Standart/2026-12-30-2f957f3bb393.md) | 11,565,073 | [TKP `2f957f3b`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/2f957f3bb393098a1c0763bf960924ffa02f1590) |
 | 2026-12-30 17:58:00 | [For GIT](./Kimishimi-For-GIT/2026-12-30-2f957f3bb393.md) | 999,708 | [TKP `2f957f3b`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/2f957f3bb393098a1c0763bf960924ffa02f1590) · [Duoray `f89ab5b3`](https://github.com/grabchevsky/Duoray-project/commit/f89ab5b3bce156768827b024e22db08727ff0915a20e7194b6c096ad50372732) |
 | 2026-12-30 17:58:00 | [Permissions](./LICENSE/2026-12-30-2f957f3bb393.md) | 2,850 | [TKP `2f957f3b`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/2f957f3bb393098a1c0763bf960924ffa02f1590) |
