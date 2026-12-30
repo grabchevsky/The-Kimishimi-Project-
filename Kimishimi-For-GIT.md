@@ -1,6 +1,6 @@
 KIMISHIMI (k) LICENSE - ПОЧТИ ВСЕ СТОЛИКИ ЗАРЕЗЕРВИРОВАНЫ
 ===
-
+NO COPYRIGHT
 ## Do what you want
 We give everyone, everywhere, permanent permission to use all or part of our work for any purpose, including commercial use. Each of us gives this permission for the code, documentation, data and other material we release under Kimishimi.
 - Run it, copy it, study it, take it apart, change it, translate it or build on it.
