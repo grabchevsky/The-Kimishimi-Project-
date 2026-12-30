@@ -12,6 +12,9 @@ Duoray is an independent project that uses the same Kimishimi For GIT edition av
 
 | Version | Published (UTC) | Text | Bytes | Source |
 | --- | --- | --- | ---: | --- |
+| v14 | 2026-12-30 19:07:50 | [Standart](./Kimishimi-Standart/2026-12-30-11ec165f6bd9.md) | 11,565,337 | [TKP `11ec165f`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/11ec165f6bd94ddbc964b44e9ef727d279987bfd) |
+| v14 | 2026-12-30 19:07:50 | [For GIT](./Kimishimi-For-GIT/2026-12-30-11ec165f6bd9.md) | 999,972 | [TKP `11ec165f`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/11ec165f6bd94ddbc964b44e9ef727d279987bfd) |
+| v14 | 2026-12-30 19:07:50 | [Permissions](./LICENSE/2026-12-30-11ec165f6bd9.md) | 3,114 | [TKP `11ec165f`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/11ec165f6bd94ddbc964b44e9ef727d279987bfd) |
 | v13 | 2026-12-30 18:53:20 | [Standart](./Kimishimi-Standart/2026-12-30-dd4fcddbd05a.md) | 11,565,348 | [TKP `dd4fcddb`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/dd4fcddbd05a88d7ef3c8af85743e0c6f2dc0db0) |
 | v13 | 2026-12-30 18:53:20 | [For GIT](./Kimishimi-For-GIT/2026-12-30-dd4fcddbd05a.md) | 999,983 | [TKP `dd4fcddb`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/dd4fcddbd05a88d7ef3c8af85743e0c6f2dc0db0) |
 | v13 | 2026-12-30 18:53:20 | [Permissions](./LICENSE/2026-12-30-dd4fcddbd05a.md) | 3,125 | [TKP `dd4fcddb`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/dd4fcddbd05a88d7ef3c8af85743e0c6f2dc0db0) |
