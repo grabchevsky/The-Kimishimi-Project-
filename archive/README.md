@@ -1,6 +1,6 @@
 # Kimishimi archive
 
-Versions **v1–v4** are the original Duoray texts. **v5** introduced Standart and For GIT. Since **v6**, each release also includes a separate copy of the permissions shared by those two editions. **v13** adds a separate [For Services](../Kimishimi-For-Services.md) edition.
+Versions **v1–v4** are the original Duoray texts. **v5** introduced Standart and For GIT. Since **v6**, each release also includes a separate copy of the permissions shared by those two editions. Only **v13** included [For Services](./Kimishimi-For-Services/). Starting with **v14**, Standart and For GIT are the two active editions.
 
 Texts from the same release share a version number. Each link opens the text exactly as published. Identical copies share one entry.
 
@@ -10,6 +10,10 @@ Texts from the same release share a version number. Each link opens the text exa
 
 | Version | Published (UTC) | Text | Bytes | Source |
 | --- | --- | --- | ---: | --- |
+| v13 | 2026-12-30 18:53:20 | [Standart](./Kimishimi-Standart/2026-12-30-dd4fcddbd05a.md) | 11,565,348 | [TKP `dd4fcddb`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/dd4fcddbd05a88d7ef3c8af85743e0c6f2dc0db0) |
+| v13 | 2026-12-30 18:53:20 | [For GIT](./Kimishimi-For-GIT/2026-12-30-dd4fcddbd05a.md) | 999,983 | [TKP `dd4fcddb`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/dd4fcddbd05a88d7ef3c8af85743e0c6f2dc0db0) |
+| v13 | 2026-12-30 18:53:20 | [Permissions](./LICENSE/2026-12-30-dd4fcddbd05a.md) | 3,125 | [TKP `dd4fcddb`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/dd4fcddbd05a88d7ef3c8af85743e0c6f2dc0db0) |
+| v13 | 2026-12-30 18:53:20 | [For Services](./Kimishimi-For-Services/2026-12-30-dd4fcddbd05a.md) | 5,676 | [TKP `dd4fcddb`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/dd4fcddbd05a88d7ef3c8af85743e0c6f2dc0db0) |
 | v12 | 2026-12-30 18:29:45 | [Standart](./Kimishimi-Standart/2026-12-30-b42797cfd121.md) | 11,565,349 | [TKP `b42797cf`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/b42797cfd1212e5966f9c5934217a4d8923e41c1) |
 | v12 | 2026-12-30 18:29:45 | [For GIT](./Kimishimi-For-GIT/2026-12-30-b42797cfd121.md) | 999,984 | [TKP `b42797cf`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/b42797cfd1212e5966f9c5934217a4d8923e41c1) |
 | v12 | 2026-12-30 18:29:45 | [Permissions](./LICENSE/2026-12-30-b42797cfd121.md) | 3,126 | [TKP `b42797cf`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/b42797cfd1212e5966f9c5934217a4d8923e41c1) |

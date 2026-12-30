@@ -7,7 +7,7 @@ on:
       - LICENSE.md
       - Kimishimi-For-GIT.md
       - Kimishimi-Standart.md
-      - Kimishimi-For-Services.md
+      - .github/scripts/editions.py
       - .github/scripts/archive.py
       - .github/workflows/archive.yml
   workflow_dispatch:
@@ -49,3 +49,5 @@ jobs:
             git switch --detach FETCH_HEAD
           done
           exit 1
+      - name: Check shared permissions, edition sizes and unique lines
+        run: python3 .github/scripts/editions.py

@@ -4,6 +4,7 @@
 
 | Version | Published (UTC) | Text | Bytes | Source |
 | --- | --- | --- | ---: | --- |
+| v13 | 2026-12-30 18:53:20 | [For GIT](./2026-12-30-dd4fcddbd05a.md) | 999,983 | [TKP `dd4fcddb`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/dd4fcddbd05a88d7ef3c8af85743e0c6f2dc0db0) |
 | v12 | 2026-12-30 18:29:45 | [For GIT](./2026-12-30-b42797cfd121.md) | 999,984 | [TKP `b42797cf`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/b42797cfd1212e5966f9c5934217a4d8923e41c1) |
 | v11 | 2026-12-30 18:24:49 | [For GIT](./2026-12-30-f8890c513095.md) | 999,980 | [TKP `f8890c51`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/f8890c513095f2f22c40b513d24e59aa580bf1ad) · [Duoray `25a4e939`](https://github.com/grabchevsky/Duoray-project/commit/25a4e9395a769e92f52a13edd36db5e128245e124c6653826fc002a6ea996b9c) |
 | v10 | 2026-12-30 18:15:51 | [For GIT](./2026-12-30-37f460fd1004.md) | 999,982 | [TKP `37f460fd`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/37f460fd1004f984ac2462719efa673ad4259212) · [Duoray `70262beb`](https://github.com/grabchevsky/Duoray-project/commit/70262beb5090f04f4d0972878ef4662d8192f48991ed5b56d6558b4787807b09) |

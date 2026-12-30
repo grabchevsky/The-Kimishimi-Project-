@@ -7,6 +7,9 @@ EDITIONS = {
     "Kimishimi-Standart.md": "Standart",
     "Kimishimi-For-GIT.md": "For GIT",
     "LICENSE.md": "Permissions",
+}
+HISTORY = {
+    **EDITIONS,
     "Kimishimi-For-Services.md": "For Services",
 }
 SOURCE = "https://github.com/grabchevsky/The-Kimishimi-Project-/commit/"
@@ -31,19 +34,19 @@ def files(commit, *paths):
 
 def collect():
     # Revisit the full history so a single push can replace several versions.
-    known = {oid for _, oid in files("HEAD", *EDITIONS, "archive/")}
+    known = {oid for _, oid in files("HEAD", *HISTORY, "archive/")}
     commits = git("rev-list", "--reverse", "--topo-order", "--full-history",
-                  "--timestamp", "HEAD", "--", *EDITIONS).decode().splitlines()
+                  "--timestamp", "HEAD", "--", *HISTORY).decode().splitlines()
     for record in commits:
         seconds, commit = record.split()
         date = datetime.fromtimestamp(int(seconds), timezone.utc)
-        for name, oid in files(commit, *EDITIONS):
-            if name not in EDITIONS or oid in known:
+        for name, oid in files(commit, *HISTORY):
+            if name not in HISTORY or oid in known:
                 continue
             known.add(oid)
             folder = Path(name).stem
             path = ARCHIVE / folder / f"{date:%Y-%m-%d}-{commit[:12]}.md"
-            yield path, oid, date, commit, EDITIONS[name]
+            yield path, oid, date, commit, HISTORY[name]
 
 
 def version(row):
@@ -51,7 +54,7 @@ def version(row):
 
 
 def edition_indexes(rows):
-    for name, title in EDITIONS.items():
+    for name, title in HISTORY.items():
         folder = Path(name).stem
         path = ARCHIVE / folder / "README.md"
         if path.resolve() != path.absolute():
@@ -60,8 +63,9 @@ def edition_indexes(rows):
         links = [row.replace(prefix, "](./") for row in rows if prefix in row]
         if not links:
             continue
+        current = f"[Current text](../../{name}) · " if name in EDITIONS else "Archive only · "
         text = (f"# Kimishimi · {title}\n\n"
-                f"[Current text](../../{name}) · [All versions](../README.md)\n\n"
+                f"{current}[All versions](../README.md)\n\n"
                 + HEADER + "\n".join(links) + "\n")
         if not path.exists() or path.read_text(encoding="utf-8") != text:
             path.write_text(text, encoding="utf-8")

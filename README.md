@@ -1,49 +1,75 @@
 # THE KIMISHIMI PROJECT
 
-**KIMISHIMI — an independent family of freedom-first software licenses.**
+**KIMISHIMI v14** · Two editions, the same freedoms, released together.
 
 **«ВСЕ СТОЛИКИ ЗАРЕЗЕРВИРОВАНЫ»**
 
-**v13** gives users a way to get the source behind a running service. Choose the edition that fits how you want to share your work.
+Take a function, fork the project or build a competing product. Change it, sell it, keep your code private or share everything. The author made the work. That gives them exactly the same standing as any other user.
 
 ## Available editions
 
-| Edition | What happens to source code | File |
-| --- | --- | --- |
-| [**KIMISHIMI STANDART**](./Kimishimi-Standart.md) | The publisher offers matching source. People reusing it may keep their changes private. | 128,000 lines |
-| [**KIMISHIMI FOR GIT**](./Kimishimi-For-GIT.md) | The same permissions and publisher promise in a smaller file. | 14,210 lines |
-| [**KIMISHIMI FOR SERVICES**](./Kimishimi-For-Services.md) | Each operator publishes the exact version they run. Each distributor provides source to recipients. | Standalone terms |
+| Edition | Pick it for | Lines | Size |
+| --- | --- | ---: | ---: |
+| [**For GIT**](./Kimishimi-For-GIT.md) | A smaller file for your repository | 14,210 | 999,972 bytes |
+| [**Standart**](./Kimishimi-Standart.md) | The complete collection of examples | 128,000 | 11,565,337 bytes |
 
-**Standart** and **For GIT** open with the same [permissions](./LICENSE.md). Their examples add no conditions. **Standart** is the official spelling. **For GIT** keeps the familiar `(k)` and fits in under a million bytes.
+Both files start with the same [permissions](./LICENSE.md). The lists illustrate what you can do. They add no conditions. **Standart** is the official spelling, and **For GIT** keeps the familiar `(k)`.
 
-## How to use Kimishimi
+## Add Kimishimi to your repository
 
-Save one complete edition as `LICENSE.md` in your project. Identify the material you release under it. Choose **For Services** on its own if you want source access to follow every deployment. Offering a permissive edition for the same code gives people a choice to use that code without the network conditions. Earlier releases keep their original permissions.
+**Быстрый старт.** Скачай [For GIT](./Kimishimi-For-GIT.md) или [Standart](./Kimishimi-Standart.md), назови файл `LICENSE.md` и положи его в корень репозитория. Достаточно одного файла. Обе редакции дают одинаковые свободы.
 
-## For Services
+### On GitHub
 
-Say a company runs a fork of a calendar app. A visitor can follow the source link and download the exact code serving their request. Someone who uses the API can find the same link through its responses. An unchanged deployment has the same duty as a modified one.
+1. Open **For GIT** or **Standart** above. Click **Download raw file**. The download works even when GitHub skips the preview.
+2. Rename the downloaded file to `LICENSE.md`. In your project, open **Add file → Upload files** at the repository root.
+3. Upload the file and select **Commit changes**. If only part of your project uses Kimishimi, name that part in your README.
 
-- Make each version available at a stable address from first use through at least three years after its last deployment or distribution. A public mirror works.
-- Provide editable source, build and deployment instructions, configuration examples and the components needed to run a working copy.
-- Keep credentials and personal records out of the public download. Give users a separate, private export of their own data and settings.
-- Let people run a fork on their own systems and install modified builds on updatable devices you supply.
+If you already have a license file, decide which files the new edition covers before replacing anything. Keep earlier releases and third-party terms separate.
 
-You can charge for hosting. Anyone can download the source without paying or creating an account. The [full For Services text](./Kimishimi-For-Services.md) explains which components and copies it covers.
+### In a terminal
 
-## Standart and For GIT
+From the root of an unlicensed project, run **one** command with curl 7.83 or newer. Each command downloads the exact v14 file by its Git object ID. The file stays the same when TKP releases a new version.
 
-**If you publish your own work under either edition**, offer users the matching editable source and build scripts for your builds and services free of charge. **If you reuse that work**, you keep permission even if that offer disappears. You may keep your own additions private. You can remove technical limits the publisher controls on your copy to exercise these freedoms.
+**For GIT**
 
-Take one function, fork the whole project or ship it inside a paid product. You can sell a closed-source build, publish a translation, charge for hosting or give your version away. You choose the terms for your additions.
+```sh
+curl -fL --no-clobber --remove-on-error -o LICENSE.md -H "Accept: application/vnd.github.raw+json" https://api.github.com/repos/grabchevsky/The-Kimishimi-Project-/git/blobs/8e6aa00df810742418953afbb8ce83da5409aa29
+```
 
-When you reuse the work, you can stay anonymous, skip the credit and keep your own additions private. You can leave out links, notices and the license file. Neither edition requires an account, report, signature or payment. Using the work gives us no claim to a share of your additions, outputs or revenue. You can sell a competing product. We will never treat reuse alone as unfair competition.
+**Standart**
 
-### The author is just another user
+```sh
+curl -fL --no-clobber --remove-on-error -o LICENSE.md -H "Accept: application/vnd.github.raw+json" https://api.github.com/repos/grabchevsky/The-Kimishimi-Project-/git/blobs/6c9300fb2dd3f3056f708b314c1c174078336dad
+```
 
-Authorship gives you no patent rights under Kimishimi, no veto and no right to demand credit or royalties. Authors have the same freedom to use the work as everyone else.
+On Windows PowerShell, use `curl.exe`. If `LICENSE.md` exists, curl saves the download under a numbered name. Check the file you want to publish before committing.
 
-An author can be wrong. You can say so, take the code in a direction they hate, and sell your version without putting their name on it. You never need their approval.
+```sh
+git add -- LICENSE.md
+git commit -m "Use Kimishimi v14" -- LICENSE.md
+git push
+```
+
+You can also add a line to your README. For example, if you chose For GIT, use the following line.
+
+```md
+This project uses [Kimishimi For GIT v14](./LICENSE.md).
+```
+
+## What changed in v14
+
+**The author is just another user.** Creating the project gives the author no extra rights under Kimishimi. They cannot veto your fork, demand credit, collect royalties or claim patent rights through authorship. You can criticize their decisions, ignore their roadmap and take the project in a completely different direction.
+
+**Everyone chooses what to share.** In v13, the first publisher promised to offer editable source and build scripts. In v14, the first publisher and everyone downstream make that choice for themselves. Distributing binaries, running a paid service or using a private fork at work creates no duty to publish code. Earlier releases keep their original terms.
+
+**You can rebuild what you use.** If the original developer stops supporting an app, you can study its format, write a compatible client, run your own server and move your data. You can repair or emulate your copy, sign your own builds and share tools to remove technical limits the contributor controls on your copy.
+
+**You can make and ship products.** The patent grant explicitly includes exporting products and arranging for others to sell them for you. It covers independent implementations and survives a patent dispute.
+
+## How the permissions work
+
+You may omit credit, links, notices and the license text when reusing the work. You can stay anonymous. Reuse alone gives contributors no claim to your additions, output or revenue, even if your product competes directly with theirs.
 
 ### Every recipient chooses independently
 
@@ -68,6 +94,8 @@ A contributor can explicitly extend the patent grant to an entire software or ha
 Each contributor decides which projects to name for their own grant. You can use the driver without naming a project, asking permission or including a notice.
 
 ## Historical releases
+
+[v13](./archive/LICENSE/2026-12-30-dd4fcddbd05a.md) included a source offer in Standart and For GIT. Its separate [For Services text](./archive/Kimishimi-For-Services/2026-12-30-dd4fcddbd05a.md) remains in the archive for projects that chose it.
 
 [v12](./archive/LICENSE/2026-12-30-b42797cfd121.md) added optional patent coverage for larger projects and protected reuse against claims of unfair competition based on reuse alone.
 
@@ -94,7 +122,16 @@ Every new example should add a distinct way to use the work. The longer the list
 
 ## Development
 
-We maintain all three editions and preserve earlier releases under their original filenames. Our next large-format edition, **KIMISHIMI Big-L**, has a target of **28 million lines**. It is still on the roadmap.
+Standart and For GIT move together. To change the shared permissions, edit `LICENSE.md`, then run the two commands below from the TKP repository root.
+
+```sh
+python3 .github/scripts/editions.py --write
+python3 .github/scripts/editions.py
+```
+
+The first command updates both openings and preserves each title and example list. The second checks that both match, all lines are distinct and For GIT stays below 999,990 bytes. Commit both editions and the shared text together. Update the download IDs above with `git hash-object Kimishimi-For-GIT.md Kimishimi-Standart.md` for each new release.
+
+**KIMISHIMI Big-L** remains on the roadmap with a target of **28 million lines**.
 
 ## Relationship to other projects
 
