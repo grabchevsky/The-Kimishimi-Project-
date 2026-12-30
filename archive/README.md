@@ -1,8 +1,10 @@
 # Kimishimi archive
 
-Versions **v1–v4** are the original Duoray texts. **v5** introduced Standart and For GIT. Since **v6**, each release also includes a separate copy of the permissions shared by those two editions. Only **v13** included [For Services](./Kimishimi-For-Services/). Starting with **v14**, Standart and For GIT are the two active editions.
+**v1–v4** are the earliest Kimishimi releases. **v5** introduced Standart and For GIT. Since **v6**, each release also includes a separate copy of the permissions shared by those two editions. Only **v13** included [For Services](./Kimishimi-For-Services/). Starting with **v14**, Standart and For GIT are the two active editions.
 
 Texts from the same release share a version number. Each link opens the text exactly as published. Identical copies share one entry.
+
+Duoray is an independent project that uses the same Kimishimi For GIT edition available to everyone. Links to Duoray commits show which versions it used.
 
 [Current editions](../README.md#available-editions) · [Standart history](./Kimishimi-Standart/) · [For GIT history](./Kimishimi-For-GIT/) · [Shared permissions](./LICENSE/)
 
@@ -42,4 +44,4 @@ Texts from the same release share a version number. Each link opens the text exa
 | v2 | 2026-12-30 11:57:57 | [2,389 lines](./Kimishimi-2389-lines.md) | 90,943 | [Duoray `8c5ae373`](https://github.com/grabchevsky/Duoray-project/commit/8c5ae373a1a45ccec435dbe2bd09cc0f67dcac82bf0c09036cb960550d747224) · [TKP `f356162e`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/f356162e0a2e040772b871b6c06eaabac37c2253) |
 | v1 | 2026-12-30 11:45:10 | [424 lines](./Kimishimi-424-lines.md) | 7,818 | [Duoray `b9952256`](https://github.com/grabchevsky/Duoray-project/commit/b99522564b77272e04e6d4d1e5fd4bc4aa9e913bbf6f92e5c38369b5dac4e42c) · [TKP `3f7b088b`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/3f7b088b2a9dbf7f44afa02818757da3615ea4ef) |
 
-The first 128,000-line text appeared in Duoray. Its title differs from the first Standart release, so both are preserved here.
+The first 128,000-line release (v4) and the first Standart release (v5) have different titles. The archive preserves both.

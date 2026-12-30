@@ -101,12 +101,12 @@ Each contributor decides which projects to name for their own grant. You can use
 
 [v10](./archive/LICENSE/2026-12-30-37f460fd1004.md) introduced independent license choice. [v11](./archive/LICENSE/2026-12-30-f8890c513095.md) made simultaneous use explicit and added the promise to withdraw mistaken takedown requests.
 
-[Browse the complete archive](./archive/README.md) for every earlier text, including the shared permissions and the originals from Duoray.
+[Browse the complete archive](./archive/README.md) for earlier Kimishimi releases and their shared permissions.
 
 - [v1 · 424-line edition](./archive/Kimishimi-424-lines.md)
 - [v2 · 2,389-line edition](./archive/Kimishimi-2389-lines.md)
 - [v3 · 3,789-line edition](./archive/Kimishimi-3789-lines.md)
-- [v4 · 128,000-line Duoray edition](./archive/Kimishimi-128000-lines.md)
+- [v4 · 128,000-line edition](./archive/Kimishimi-128000-lines.md)
 
 **v5** introduced [Standart](./archive/Kimishimi-Standart/) and [For GIT](./archive/Kimishimi-For-GIT/). The [shared permissions](./archive/LICENSE/) have their own file starting with **v6**. Texts from the same release share a version number.
 
