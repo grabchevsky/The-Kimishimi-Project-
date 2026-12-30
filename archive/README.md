@@ -1,0 +1,24 @@
+# Kimishimi archive
+
+Each link opens the exact text as published. Identical copies share one entry. The sources point to the original commits in The Kimishimi Project (TKP) and Duoray.
+
+[Current editions](../README.md#available-editions) · [Standart history](./Kimishimi-Standart/) · [For GIT history](./Kimishimi-For-GIT/) · [Shared permissions](./LICENSE/)
+
+## Previous versions
+
+| Published (UTC) | Text | Bytes | Source |
+| --- | --- | ---: | --- |
+| 2026-12-30 17:42:00 | [Standart](./Kimishimi-Standart/2026-12-30-8cc847124ebe.md) | 11,563,315 | [TKP `8cc84712`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/8cc847124ebea191cc314aae70f53323eba8d2d0) |
+| 2026-12-30 17:42:00 | [For GIT](./Kimishimi-For-GIT/2026-12-30-8cc847124ebe.md) | 997,950 | [TKP `8cc84712`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/8cc847124ebea191cc314aae70f53323eba8d2d0) · [Duoray `851fa897`](https://github.com/grabchevsky/Duoray-project/commit/851fa897184407bf8aac3c4ad6b107e909ebeff398213f1a722086e12708d3c8) |
+| 2026-12-30 17:42:00 | [Permissions](./LICENSE/2026-12-30-8cc847124ebe.md) | 1,092 | [TKP `8cc84712`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/8cc847124ebea191cc314aae70f53323eba8d2d0) |
+| 2026-12-30 17:40:14 | [Standart](./Kimishimi-Standart/2026-12-30-5c257b2167de.md) | 11,563,303 | [TKP `5c257b21`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/5c257b2167de555ad1433479761bf22af2544adb) |
+| 2026-12-30 17:40:14 | [For GIT](./Kimishimi-For-GIT/2026-12-30-5c257b2167de.md) | 997,938 | [TKP `5c257b21`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/5c257b2167de555ad1433479761bf22af2544adb) · [Duoray `ba915134`](https://github.com/grabchevsky/Duoray-project/commit/ba915134e86f81f1483fa0333349dfaf1697c6bc7dc3604ff414e694ca2fb0c2) |
+| 2026-12-30 17:40:14 | [Permissions](./LICENSE/2026-12-30-5c257b2167de.md) | 1,080 | [TKP `5c257b21`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/5c257b2167de555ad1433479761bf22af2544adb) |
+| 2026-12-30 13:17:35 | [For GIT](./Kimishimi-For-GIT/2026-12-30-d9f3615b5c05.md) | 999,991 | [TKP `d9f3615b`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/d9f3615b5c0581c7580b7c6a8fc149210928ca18) · [Duoray `4154d647`](https://github.com/grabchevsky/Duoray-project/commit/4154d6475ba755fe69b286e2d2aae076c93683d291ca3bce8a3f8a8b05cd9046) |
+| 2026-12-30 13:17:15 | [Standart](./Kimishimi-Standart/2026-12-30-6487c246b1e6.md) | 11,565,356 | [TKP `6487c246`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/6487c246b1e621b267b718a20171bfd2376db058) |
+| 2026-12-30 13:02:55 | [128,000 lines](./Kimishimi-128000-lines.md) | 11,565,347 | [Duoray `ae3aa436`](https://github.com/grabchevsky/Duoray-project/commit/ae3aa4367d1b6bf4c6e0aba4e245d87cc50551c94a269486d80548d954117a35) |
+| 2026-12-30 12:24:01 | [3,789 lines](./Kimishimi-3789-lines.md) | 134,893 | [Duoray `63201ea7`](https://github.com/grabchevsky/Duoray-project/commit/63201ea71c519a7556fd494013855c5b91c4f993746f6f3690127f0e612d6658) · [TKP `65e9f039`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/65e9f0394df0a856e8a546384a72c8880015958b) |
+| 2026-12-30 11:57:57 | [2,389 lines](./Kimishimi-2389-lines.md) | 90,943 | [Duoray `8c5ae373`](https://github.com/grabchevsky/Duoray-project/commit/8c5ae373a1a45ccec435dbe2bd09cc0f67dcac82bf0c09036cb960550d747224) · [TKP `f356162e`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/f356162e0a2e040772b871b6c06eaabac37c2253) |
+| 2026-12-30 11:45:10 | [424 lines](./Kimishimi-424-lines.md) | 7,818 | [Duoray `b9952256`](https://github.com/grabchevsky/Duoray-project/commit/b99522564b77272e04e6d4d1e5fd4bc4aa9e913bbf6f92e5c38369b5dac4e42c) · [TKP `3f7b088b`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/3f7b088b2a9dbf7f44afa02818757da3615ea4ef) |
+
+The first 128,000-line text appeared in Duoray. Its title differs from the first Standart release, so both are preserved here.

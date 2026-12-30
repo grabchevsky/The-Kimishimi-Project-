@@ -43,9 +43,12 @@ This tells people what you chose for your project. Anyone reusing it can leave o
 
 ## Historical releases
 
+[Browse the complete archive](./archive/README.md) for every earlier text, including the shared permissions and the originals from Duoray.
+
 - [424-line edition](./archive/Kimishimi-424-lines.md)
 - [2,389-line edition](./archive/Kimishimi-2389-lines.md)
 - [3,789-line edition](./archive/Kimishimi-3789-lines.md)
+- [128,000-line Duoray edition](./archive/Kimishimi-128000-lines.md)
 
 The [archive](./archive/) preserves each of these editions as published. The [previous Standart and For GIT texts](https://github.com/grabchevsky/The-Kimishimi-Project-/tree/8102d7d71a2e93008f4446df6f78143652d0b2a4) are also available in the project history.
 
