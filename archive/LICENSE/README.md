@@ -4,6 +4,7 @@
 
 | Version | Published (UTC) | Text | Bytes | Source |
 | --- | --- | --- | ---: | --- |
+| v16 | 2026-12-31 08:54:56 | [Permissions](./2026-12-31-c2af9326639a.md) | 3,130 | [TKP `c2af9326`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/c2af9326639a4aa933aed586af82d5c430a4bbc2) |
 | v15 | 2026-12-30 22:40:22 | [Permissions](./2026-12-30-629b16ff8682.md) | 3,128 | [TKP `629b16ff`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/629b16ff868292f5895016bef6e93be82fc649a5) |
 | v14 | 2026-12-30 19:07:50 | [Permissions](./2026-12-30-11ec165f6bd9.md) | 3,114 | [TKP `11ec165f`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/11ec165f6bd94ddbc964b44e9ef727d279987bfd) |
 | v13 | 2026-12-30 18:53:20 | [Permissions](./2026-12-30-dd4fcddbd05a.md) | 3,125 | [TKP `dd4fcddb`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/dd4fcddbd05a88d7ef3c8af85743e0c6f2dc0db0) |
