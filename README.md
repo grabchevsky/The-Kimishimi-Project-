@@ -1,6 +1,6 @@
 # THE KIMISHIMI PROJECT
 
-**KIMISHIMI v16** · Two editions, the same freedoms, released together.
+**KIMISHIMI v17** · Two editions, the same freedoms, released together.
 
 **«ВСЕ СТОЛИКИ ЗАРЕЗЕРВИРОВАНЫ»**
 
@@ -29,7 +29,7 @@ If you already have a license file, decide which files the new edition covers be
 
 ### In a terminal
 
-From the root of an unlicensed project, run **one** command with curl 7.83 or newer. Each command downloads the exact v16 file by its Git object ID. The file stays the same when TKP releases a new version.
+From the root of an unlicensed project, run **one** command with curl 7.83 or newer. Each command downloads the exact current file by its Git object ID. The file stays the same when TKP releases a new version.
 
 **For GIT**
 
@@ -47,15 +47,19 @@ On Windows PowerShell, use `curl.exe`. If `LICENSE.md` exists, curl saves the do
 
 ```sh
 git add -- LICENSE.md
-git commit -m "Use Kimishimi v16" -- LICENSE.md
+git commit -m "Use Kimishimi v17" -- LICENSE.md
 git push
 ```
 
 You can also add a line to your README. For example, if you chose For GIT, use the following line.
 
 ```md
-This project uses [Kimishimi For GIT v16](./LICENSE.md).
+This project uses [Kimishimi For GIT v17](./LICENSE.md).
 ```
+
+## What changed in v17
+
+**Stronger fallback for freedom.** If the public-domain dedication or a waiver is ineffective, an unconditional, irrevocable license independently covers the same use from the original release date. If any clause is ineffective, remaining grants survive. No credit, notices, publication, registration or acceptance required. Contributors cannot waive anyone else's rights.
 
 ## What changed in v16
 
