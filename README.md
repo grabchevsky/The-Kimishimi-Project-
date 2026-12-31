@@ -1,17 +1,17 @@
 # THE KIMISHIMI PROJECT
 
-**KIMISHIMI v17** · Two editions, the same freedoms, released together.
+**KIMISHIMI v18** · Two editions, the same freedoms, released together.
 
 **«ВСЕ СТОЛИКИ ЗАРЕЗЕРВИРОВАНЫ»**
 
-Take a function, fork the project or build a competing product. Change it, sell it, keep your code private or share everything. The author made the work. That gives them exactly the same standing as any other user.
+Take a function, fork the project or build a competing product. Change it, sell it, keep your code private or share everything. The author’s role is solely that of a developer. You and everyone else have the same right to decide what to build and publish.
 
 ## Available editions
 
 | Edition | Pick it for | Lines | Size |
 | --- | --- | ---: | ---: |
-| [**For GIT**](./Kimishimi-For-GIT.md) | A smaller file for your repository | 14,210 | 999,988 bytes |
-| [**Standart**](./Kimishimi-Standart.md) | The complete collection of examples | 128,000 | 11,565,353 bytes |
+| [**For GIT**](./Kimishimi-For-GIT.md) | A smaller file for your repository | 14,210 | 999,977 bytes |
+| [**Standart**](./Kimishimi-Standart.md) | The complete collection of examples | 128,000 | 11,565,342 bytes |
 
 After their titles, both files have the same [permissions](./LICENSE.md). The lists illustrate what you can do. They add no conditions. **Standart** is the official spelling, and **For GIT** keeps the familiar `(k)`.
 
@@ -34,32 +34,42 @@ From the root of an unlicensed project, run **one** command with curl 7.83 or ne
 **For GIT**
 
 ```sh
-curl -fL --no-clobber --remove-on-error -o LICENSE.md -H "Accept: application/vnd.github.raw+json" https://api.github.com/repos/grabchevsky/The-Kimishimi-Project-/git/blobs/3b26ddf5ff5c5c0a2bcd665f1fdc03effca9c7d4
+curl -fL --no-clobber --remove-on-error -o LICENSE.md -H "Accept: application/vnd.github.raw+json" https://api.github.com/repos/grabchevsky/The-Kimishimi-Project-/git/blobs/0e7eabcb276ba4472590d04b69ae84e5984f7029
 ```
 
 **Standart**
 
 ```sh
-curl -fL --no-clobber --remove-on-error -o LICENSE.md -H "Accept: application/vnd.github.raw+json" https://api.github.com/repos/grabchevsky/The-Kimishimi-Project-/git/blobs/85e8062f794e46affaef10e3493cf2d9e271d4a4
+curl -fL --no-clobber --remove-on-error -o LICENSE.md -H "Accept: application/vnd.github.raw+json" https://api.github.com/repos/grabchevsky/The-Kimishimi-Project-/git/blobs/c0bbeecf1b551ae8b4b5d884f96ccb7b22fd4608
 ```
 
 On Windows PowerShell, use `curl.exe`. If `LICENSE.md` exists, curl saves the download under a numbered name. Check the file you want to publish before committing.
 
 ```sh
 git add -- LICENSE.md
-git commit -m "Use Kimishimi v17" -- LICENSE.md
+git commit -m "Use Kimishimi v18" -- LICENSE.md
 git push
 ```
 
 You can also add a line to your README. For example, if you chose For GIT, use the following line.
 
 ```md
-This project uses [Kimishimi For GIT v17](./LICENSE.md).
+This project uses [Kimishimi For GIT v18](./LICENSE.md).
 ```
+
+## What changed in v18
+
+**The author is solely the developer.** The people who release a project under Kimishimi reserve no exclusive rights, ownership or control over it. Each gives up every right they can waive and grants everyone the same freedoms directly. Where a right survives, the developer promises never to use it against you.
+
+**You decide what to build.** Suppose the original developer rejects your changes and closes the repository. You can publish the project under its existing name, choose a new direction and sell your builds. You need no vote, approval or signature from the developer or other users. They remain free to do the same. You owe the developer no credit, royalties or share of your changes.
+
+**По-русски.** Автор выступает только как разработчик. Все права, которые даёт Kimishimi, в равной мере принадлежат каждому. Любой может продолжить проект, изменить его, выпускать свои версии и продавать их без согласования с автором или другими пользователями.
 
 ## What changed in v17
 
 **Stronger fallback for freedom.** If the public-domain dedication or a waiver is ineffective, an unconditional, irrevocable license independently covers the same use from the original release date. If any clause is ineffective, remaining grants survive. No credit, notices, publication, registration or acceptance required. Contributors cannot waive anyone else's rights.
+
+The v17 [permissions](./archive/LICENSE/2026-12-31-1e1fef1cc614.md) and [For GIT](./archive/Kimishimi-For-GIT/2026-12-31-ae54bac26d2f.md) included this fallback. [Standart](./archive/Kimishimi-Standart/2026-12-31-c2af9326639a.md) still carried the v16 wording. Both v18 editions include the fallback.
 
 ## What changed in v16
 
@@ -69,7 +79,7 @@ This project uses [Kimishimi For GIT v17](./LICENSE.md).
 
 **You can keep building.** A device maker can use a published design, commission a factory to make it and ship under the original name. Someone else can implement its protocol from the specification without ever receiving the original code. The patent grant covers both cases for claims that the contributor can license, even through a patent dispute.
 
-Read the [v16 review and comparison with UPD 1.5.2](./SENATE-v16.md) or open the original v15 [permissions](./archive/LICENSE/2026-12-30-629b16ff8682.md), [For GIT](./archive/Kimishimi-For-GIT/2026-12-30-629b16ff8682.md) and [Standart](./archive/Kimishimi-Standart/2026-12-30-629b16ff8682.md).
+Open the original v15 [permissions](./archive/LICENSE/2026-12-30-629b16ff8682.md), [For GIT](./archive/Kimishimi-For-GIT/2026-12-30-629b16ff8682.md) and [Standart](./archive/Kimishimi-Standart/2026-12-30-629b16ff8682.md).
 
 ## What changed in v15
 
@@ -79,7 +89,7 @@ Read the [v16 review and comparison with UPD 1.5.2](./SENATE-v16.md) or open the
 
 **You decide what to share.** The permissions explicitly cover code, documentation and data. You can keep your additions and outputs private. The public domain dedication now also addresses privacy, publicity and unfair competition rights that contributors can waive in the work.
 
-Read the [Senate decisions and comparison](./SENATE-v15.md) or open the original v14 [permissions](./archive/LICENSE/2026-12-30-11ec165f6bd9.md), [For GIT](./archive/Kimishimi-For-GIT/2026-12-30-11ec165f6bd9.md) and [Standart](./archive/Kimishimi-Standart/2026-12-30-11ec165f6bd9.md).
+Open the original v14 [permissions](./archive/LICENSE/2026-12-30-11ec165f6bd9.md), [For GIT](./archive/Kimishimi-For-GIT/2026-12-30-11ec165f6bd9.md) and [Standart](./archive/Kimishimi-Standart/2026-12-30-11ec165f6bd9.md).
 
 ## What changed in v14
 
@@ -146,7 +156,7 @@ Every new example should add a distinct way to use the work. The longer the list
 
 ## Development
 
-Standart and For GIT move together. Both go through the [same four Senate reviews](./AGENTS.md) before publication. To change the shared permissions, edit `LICENSE.md`, then run the two commands below from the TKP repository root.
+Standart and For GIT move together. To change the shared permissions, edit `LICENSE.md`, then run the two commands below from the TKP repository root.
 
 ```sh
 python3 .github/scripts/editions.py --write

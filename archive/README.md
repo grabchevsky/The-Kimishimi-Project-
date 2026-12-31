@@ -2,7 +2,7 @@
 
 **v1–v4** are the earliest Kimishimi releases. **v5** introduced Standart and For GIT. Since **v6**, each release also includes a separate copy of the permissions shared by those two editions. Only **v13** included [For Services](./Kimishimi-For-Services/). Starting with **v14**, Standart and For GIT are the two active editions.
 
-Texts from the same release share a version number. Each link opens the text exactly as published. Identical copies share one entry.
+Texts from the same release share a version number. Each link opens the text exactly as published. Identical copies share one entry. The Standart file in v17 was identical to [v16 Standart](./Kimishimi-Standart/2026-12-31-c2af9326639a.md).
 
 Duoray is an independent project that uses the same Kimishimi For GIT edition available to everyone. Links to Duoray commits show which versions it used.
 
@@ -12,6 +12,9 @@ Duoray is an independent project that uses the same Kimishimi For GIT edition av
 
 | Version | Published (UTC) | Text | Bytes | Source |
 | --- | --- | --- | ---: | --- |
+| v17 | 2026-12-31 09:19:33 | [For GIT](./Kimishimi-For-GIT/2026-12-31-ae54bac26d2f.md) | 999,895 | [TKP `ae54bac2`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/ae54bac26d2f3b67d46377ff07413d93df36fcec) |
+| v17 | 2026-12-31 09:18:29 | [Permissions](./LICENSE/2026-12-31-1e1fef1cc614.md) | 4,013 | [TKP `1e1fef1c`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/1e1fef1cc614a4c588819371de16370d72007378) |
+| v16 | 2026-12-31 08:54:56 | [Standart](./Kimishimi-Standart/2026-12-31-c2af9326639a.md) | 11,565,353 | [TKP `c2af9326`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/c2af9326639a4aa933aed586af82d5c430a4bbc2) |
 | v16 | 2026-12-31 08:54:56 | [Permissions](./LICENSE/2026-12-31-c2af9326639a.md) | 3,130 | [TKP `c2af9326`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/c2af9326639a4aa933aed586af82d5c430a4bbc2) |
 | v16 | 2026-12-31 08:54:56 | [For GIT](./Kimishimi-For-GIT/2026-12-31-c2af9326639a.md) | 999,988 | [TKP `c2af9326`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/c2af9326639a4aa933aed586af82d5c430a4bbc2) |
 | v15 | 2026-12-30 22:40:22 | [Standart](./Kimishimi-Standart/2026-12-30-629b16ff8682.md) | 11,565,351 | [TKP `629b16ff`](https://github.com/grabchevsky/The-Kimishimi-Project-/commit/629b16ff868292f5895016bef6e93be82fc649a5) |

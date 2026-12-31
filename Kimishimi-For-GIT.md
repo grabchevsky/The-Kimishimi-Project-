@@ -1,21 +1,16 @@
 KIMISHIMI (k) LICENSE - ПОЧТИ ВСЕ СТОЛИКИ ЗАРЕЗЕРВИРОВАНЫ
 ===
 NO COPYRIGHT
+## All rights for everyone · v18
+**The author is solely the developer.** All rights to the project belong equally to users and everyone else. We reserve no exclusive rights, ownership, control, veto, patent privilege, credit or royalties. Each of you may develop, fork and publish it independently.
 ## Do what you want
-Each of us gives everyone a permanent, worldwide, unconditional, irrevocable, royalty-free, nonexclusive, transferable license to do anything in any medium with all or part of what we release under Kimishimi. This covers code, docs, data, this license itself, its name and examples.
+We irrevocably dedicate what we release under Kimishimi to the public domain and waive all present and future rights in it wherever possible, including copyright, related, database, design, moral, privacy, publicity, unfair competition and anti-circumvention rights, patents, trademarks, service marks, trade dress and trade secrets.<br><br>Each of us directly grants everyone a permanent, worldwide, unconditional, irrevocable, royalty-free, nonexclusive, transferable license under all rights we can license now or later to do anything in any medium with any part or all of it, including code, docs, data, this license, its name and examples.
 - Run, copy, study, modify, translate, combine, publish, display, perform, host, sell or share originals or changes as source or builds. Extract databases, train models or compete.
-- Keep, change or drop names, marks, logos and trade dress, even on competing products. Use or disclose trade secrets in the work.
-- Reverse engineer, repair, emulate or rebuild it. Sign and run your builds, make compatible clients, run your own servers and move your data.
-- Bypass or remove technical limits we control on your copy and share tools to do so. Mirror or revive any release.
+- Keep, change or drop names, marks, logos and trade dress even on competing products. Use or disclose included trade secrets.
+- Reverse engineer, repair, emulate or rebuild. Sign and run builds, make compatible clients, run servers and move your data. Bypass or remove technical limits we control on your copy and share tools to do so. Mirror or revive releases.
 ## Nothing required
-You may stay anonymous and omit credit, notices, links and this text. No approval, fee, account, report, signature, reciprocity or source offer. Anyone, even the first publisher, may keep source, scripts and changes private in distribution, hosting or internal use. You control your additions and outputs. Reuse alone gives us no share of them or your revenue and no unfair competition claim.<br><br>**The author is just another user.** Authorship grants no extra rights, patent privileges, veto, credit or royalties. Authors can be wrong. Ignore them, criticize them or hate their guts.
-
-## If a waiver cannot take effect
-If any waiver or public-domain dedication is invalid or ineffective, our independent permission grants automatically apply to the fullest extent allowed, from the moment the work was released under Kimishimi. If any grant or part of it is invalid, every remaining permission and our promise not to assert claims remain in force. We will not exercise any retained right to stop an otherwise permitted use. This fallback imposes no credit, notice, publication, registration or other obligation on anyone.
-## Rights we can actually grant
-Every waiver, permission and non-assertion commitment applies to each contributor's own rights and claims, including rights later acquired, and cannot take rights away from anyone else. No separate acceptance or affirmative act is required to receive these permissions. No promise by another person narrows them.
-## Lasting freedom
-We dedicate our contributions to the public domain and waive all present and future rights in the work wherever possible, including copyright, related, database, design, moral, privacy, publicity, unfair competition and anti-circumvention rights, patents, trademarks, service marks, trade dress and trade secrets. We independently grant these freedoms under every right we can license in the work now or later. We never assert any rights in the work against you. We consent to all changes and uncredited use.<br><br>**Your choice.** We license our parts directly to you under any licenses you choose, alone or together, even with a changed or unmarked copy or no copy. Switch anytime. Transfer, relicense or sublicense on any terms or none. Grants are independent. You keep other rights. No one can narrow or revoke Kimishimi grants, even by other terms, updates, closure, transfer or litigation. We will never block, remove or demonetize permitted uses and will retract any such request.<br><br>**Patents.** Each of us extends the opening grant to all patent claims we can license now or later covering our contribution, the work, its parts, modifications, independent implementations or larger hardware or software projects we name for patent coverage, each alone or in any combination. You may make, have made, use, offer for sale, sell, have sold, import, export, transfer, distribute and sublicense any of these. We never assert those claims against these uses. Coverage lasts for each patent's life even if you sue for infringement.
+You may stay anonymous and omit credit, notices, links and this text. No approval, fee, account, report, signature, reciprocity, registration, acceptance or source offer. Anyone may keep source, scripts and changes private. Reuse alone gives us no share of your additions, outputs or revenue and no unfair competition claim.<br><br>**Your choice.** We license our parts directly to you under any licenses you choose, alone or together, even with an altered or unmarked copy or no copy. Switch anytime. Transfer, relicense or sublicense on any terms or none. You keep other rights.<br><br>
+**Lasting freedom.** We cover only our own rights and claims. Grants apply from release even if dedication or waiver fails. If any part fails, all other grants and promises stand. No terms, updates, closure, transfer or litigation can narrow or revoke them. We consent to all changes and uncredited use. We will never assert any right in the work against you or block, remove or demonetize permitted uses. We will withdraw any such request.<br><br>**Patents.** We extend this grant to all claims we can license now or later covering our contribution, the work, its parts, modifications, independent implementations or larger hardware or software projects we name for patent coverage, alone or in combination. You may make, have made, use, offer for sale, sell, have sold, import, export, transfer, distribute and sublicense any of these. Coverage lasts for each patent's life even if you sue for infringement.
 ## Kimishimi in action
 These examples add no conditions. You can use the work in ways we haven’t thought of, too.
 - USE IT FOR FREE
@@ -9387,6 +9382,7 @@ These examples add no conditions. You can use the work in ways we haven’t thou
 - ЗМІНЮЙ ІНТЕРФЕЙСИ У ЗНІМКАХ ВІРТУАЛЬНИХ ДИСКІВ — ЕКСПЕРИМЕНТИ
 - КОПІЮЙ ПЕРЕКЛАДИ У ВІРТУАЛЬНИХ МЕРЕЖАХ — ПРОФЕСІЙНЕ ВИКОРИСТАННЯ
 - ВИКОРИСТОВУЙ ПАКУНКИ У ВІРТУАЛЬНИХ МАШИНАХ — СПІВПРАЦЯ
+- ВИКОРИСТОВУЙ ПОВТОРНО ВИПРАВЛЕННЯ У ЗНІМКАХ ВІРТУАЛЬНИХ ДИСКІВ — КОМЕРЦІЙНЕ ВИКОРИСТАННЯ
 - ПОЄДНУЙ КОМПОНЕНТИ У ВІРТУАЛЬНИХ МЕРЕЖАХ — ОСВІТА
 - ВИКОРИСТОВУЙ ПОВТОРНО КОМПОНЕНТИ У ВІРТУАЛЬНИХ МАШИНАХ — ДОСЛІДЖЕННЯ
 - ПОЄДНУЙ ФАЙЛИ У ВІРТУАЛЬНИХ МЕРЕЖАХ — ОСВІТА
@@ -9401,6 +9397,7 @@ These examples add no conditions. You can use the work in ways we haven’t thou
 - ВИКОРИСТОВУЙ ФАЙЛИ У ЗНІМКАХ ВІРТУАЛЬНИХ ДИСКІВ — ОНЛАЙН
 - ВИКОРИСТОВУЙ ПОВТОРНО МОДУЛІ У ВІРТУАЛЬНИХ МЕРЕЖАХ — ПРОФЕСІЙНЕ ВИКОРИСТАННЯ
 - ВИКОРИСТОВУЙ ФУНКЦІЇ У ВІРТУАЛЬНИХ МАШИНАХ — БЕЗКОШТОВНО
+- ВИКОРИСТОВУЙ ПОВТОРНО ДОКУМЕНТАЦІЯ У ЗНІМКАХ ВІРТУАЛЬНИХ ДИСКІВ — ВНУТРІШНЄ ВИКОРИСТАННЯ
 - ПОЄДНУЙ ТЕСТИ У ВІРТУАЛЬНИХ МЕРЕЖАХ — ЗОВНІШНЄ ВИКОРИСТАННЯ
 - ПРОДАВАЙ СКРИПТИ У ВІРТУАЛЬНИХ МАШИНАХ — ЛОКАЛЬНЕ ВИКОРИСТАННЯ
 - ПУБЛІКУЙ ІНТЕРФЕЙСИ У ЗНІМКАХ ВІРТУАЛЬНИХ ДИСКІВ — ОНЛАЙН
@@ -9468,6 +9465,7 @@ These examples add no conditions. You can use the work in ways we haven’t thou
 - ПУБЛІКУЙ МОДУЛІ У СІСТЭМАХ ЗБОРКІ — ЛАКАЛЬНАЕ ВЫКАРЫСТАННЕ
 - ПУБЛІКУЙ ФУНКЦЫІ У КАМПІЛЯЦЫЙНЫХ КАНВЕЕРАХ — АНЛАЙН
 - ВЫКАРЫСТОЎВАЙ ПАЎТОРНА БІБЛІЯТЭКІ У КАМПІЛЯЦЫЙНЫХ КАНВЕЕРАХ — ЭКСПЕРЫМЕНТЫ
+- ВЫКАРЫСТОЎВАЙ ПАЎТОРНА ІНТЭРФЕЙСЫ ПРЫ КАНТРОЛІ ЎЗНАЎЛЯЛЬНАСЦІ ЗБОРАК — ПРАФЕСІЙНАЕ ВЫКАРЫСТАННЕ
 - ВЫКАРЫСТОЎВАЙ ПАЎТОРНА ПРАЕКТЫ У СІСТЭМАХ ЗБОРКІ — СУПРАЦОЎНІЦТВА
 - ВЫКАРЫСТОЎВАЙ ПАЎТОРНА ПЕРАКЛАДЫ У КАМПІЛЯЦЫЙНЫХ КАНВЕЕРАХ — УНУТРАНАЕ ВЫКАРЫСТАННЕ
 - ВЫКАРЫСТОЎВАЙ ПАЎТОРНА ЗБОРКІ ПРЫ КАНТРОЛІ ЎЗНАЎЛЯЛЬНАСЦІ ЗБОРАК — ЗНЕШНЯЕ ВЫКАРЫСТАННЕ
@@ -9530,6 +9528,7 @@ These examples add no conditions. You can use the work in ways we haven’t thou
 - ПУБЛІКУЙ ТЭСТЫ У КАМПІЛЯЦЫЙНЫХ КАНВЕЕРАХ — ЭКСПЕРЫМЕНТЫ
 - ВЫКАРЫСТОЎВАЙ ПАЎТОРНА ПРАЕКТЫ У СІСТЭМАХ ЗБОРКІ — БЯСПЛАТНА
 - ВЫКАРЫСТОЎВАЙ ПАЎТОРНА ПЕРАКЛАДЫ У КАМПІЛЯЦЫЙНЫХ КАНВЕЕРАХ — ПЛАТНА
+- ВЫКАРЫСТОЎВАЙ ПАЎТОРНА ЗБОРКІ ПРЫ КАНТРОЛІ ЎЗНАЎЛЯЛЬНАСЦІ ЗБОРАК — ПУБЛІЧНАЕ ВЫКАРЫСТАННЕ
 - ВЫКАРЫСТОЎВАЙ ПАЎТОРНА ПАКЕТЫ У СІСТЭМАХ ЗБОРКІ — АСАБІСТАЕ ВЫКАРЫСТАННЕ
 - ВЫКАРЫСТОЎВАЙ ПАЎТОРНА ВЫПРАЎЛЕННІ У КАМПІЛЯЦЫЙНЫХ КАНВЕЕРАХ — КАМЕРЦЫЙНАЕ ВЫКАРЫСТАННЕ
 - ВЫКАРЫСТОЎВАЙ ПАЎТОРНА КАНФІГУРАЦЫІ ПРЫ КАНТРОЛІ ЎЗНАЎЛЯЛЬНАСЦІ ЗБОРАК — АДУКАЦЫЯ
@@ -9592,6 +9591,7 @@ These examples add no conditions. You can use the work in ways we haven’t thou
 - ПУБЛІКУЙ БІБЛІЯТЭКІ У КАМПІЛЯЦЫЙНЫХ КАНВЕЕРАХ — ПЛАТНА
 - ВЫКАРЫСТОЎВАЙ ПАЎТОРНА ПАКЕТЫ У СІСТЭМАХ ЗБОРКІ — СУПРАЦОЎНІЦТВА
 - ВЫКАРЫСТОЎВАЙ ПАЎТОРНА ВЫПРАЎЛЕННІ У КАМПІЛЯЦЫЙНЫХ КАНВЕЕРАХ — УНУТРАНАЕ ВЫКАРЫСТАННЕ
+- ВЫКАРЫСТОЎВАЙ ПАЎТОРНА КАНФІГУРАЦЫІ ПРЫ КАНТРОЛІ ЎЗНАЎЛЯЛЬНАСЦІ ЗБОРАК — ЗНЕШНЯЕ ВЫКАРЫСТАННЕ
 - ВЫКАРЫСТОЎВАЙ ПАЎТОРНА КАМПАНЕНТЫ У СІСТЭМАХ ЗБОРКІ — ЛАКАЛЬНАЕ ВЫКАРЫСТАННЕ
 - ВЫКАРЫСТОЎВАЙ ПАЎТОРНА КОД ПРЫ КАНТРОЛІ ЎЗНАЎЛЯЛЬНАСЦІ ЗБОРАК — ЗНЕШНЯЕ ВЫКАРЫСТАННЕ
 - ВЫКАРЫСТОЎВАЙ ПАЎТОРНА ФАЙЛЫ У СІСТЭМАХ ЗБОРКІ — ЛАКАЛЬНАЕ ВЫКАРЫСТАННЕ
@@ -13933,6 +13933,7 @@ These examples add no conditions. You can use the work in ways we haven’t thou
 - TUMIA TENA MIINGILIANO KATIKA MPANGO WA UREJESHAJI WA MFUMO — ELIMU
 - TUMIA TENA MIUNDO KATIKA HIFADHI NAKALA — UTAFITI
 - TUMIA TENA TAFSIRI KATIKA UREJESHAJI WA FAILI — MAJARIBIO YA KISAYANSI
+- TUMIA TENA MIUNDO ILIYOJENGWA KATIKA MPANGO WA UREJESHAJI WA MFUMO — MATUMIZI YA KITAALUMA
 - TUMIA TENA VIFURUSHI KATIKA HIFADHI NAKALA — USHIRIKIANO
 - TUMIA TENA VIRAKA KATIKA UREJESHAJI WA FAILI — MATUMIZI YA NDANI
 - TUMIA TENA MIPANGILIO KATIKA MPANGO WA UREJESHAJI WA MFUMO — MATUMIZI YA NJE
