@@ -9,6 +9,11 @@ Each of us gives everyone a permanent, worldwide, unconditional, irrevocable, ro
 - Bypass or remove technical limits we control on your copy and share tools to do so. Mirror or revive any release.
 ## Nothing required
 You may stay anonymous and omit credit, notices, links and this text. No approval, fee, account, report, signature, reciprocity or source offer. Anyone, even the first publisher, may keep source, scripts and changes private in distribution, hosting or internal use. You control your additions and outputs. Reuse alone gives us no share of them or your revenue and no unfair competition claim.<br><br>**The author is just another user.** Authorship grants no extra rights, patent privileges, veto, credit or royalties. Authors can be wrong. Ignore them, criticize them or hate their guts.
+
+## If a waiver cannot take effect
+If any waiver or public-domain dedication is invalid or ineffective, our independent permission grants automatically apply to the fullest extent allowed, from the moment the work was released under Kimishimi. If any grant or part of it is invalid, every remaining permission and our promise not to assert claims remain in force. We will not exercise any retained right to stop an otherwise permitted use. This fallback imposes no credit, notice, publication, registration or other obligation on anyone.
+## Rights we can actually grant
+Every waiver, permission and non-assertion commitment applies to each contributor's own rights and claims, including rights later acquired, and cannot take rights away from anyone else. No separate acceptance or affirmative act is required to receive these permissions. No promise by another person narrows them.
 ## Lasting freedom
 We dedicate our contributions to the public domain and waive all present and future rights in the work wherever possible, including copyright, related, database, design, moral, privacy, publicity, unfair competition and anti-circumvention rights, patents, trademarks, service marks, trade dress and trade secrets. We independently grant these freedoms under every right we can license in the work now or later. We never assert any rights in the work against you. We consent to all changes and uncredited use.<br><br>**Your choice.** We license our parts directly to you under any licenses you choose, alone or together, even with a changed or unmarked copy or no copy. Switch anytime. Transfer, relicense or sublicense on any terms or none. Grants are independent. You keep other rights. No one can narrow or revoke Kimishimi grants, even by other terms, updates, closure, transfer or litigation. We will never block, remove or demonetize permitted uses and will retract any such request.<br><br>**Patents.** Each of us extends the opening grant to all patent claims we can license now or later covering our contribution, the work, its parts, modifications, independent implementations or larger hardware or software projects we name for patent coverage, each alone or in any combination. You may make, have made, use, offer for sale, sell, have sold, import, export, transfer, distribute and sublicense any of these. We never assert those claims against these uses. Coverage lasts for each patent's life even if you sue for infringement.
 ## Kimishimi in action
@@ -9382,7 +9387,6 @@ These examples add no conditions. You can use the work in ways we haven’t thou
 - ЗМІНЮЙ ІНТЕРФЕЙСИ У ЗНІМКАХ ВІРТУАЛЬНИХ ДИСКІВ — ЕКСПЕРИМЕНТИ
 - КОПІЮЙ ПЕРЕКЛАДИ У ВІРТУАЛЬНИХ МЕРЕЖАХ — ПРОФЕСІЙНЕ ВИКОРИСТАННЯ
 - ВИКОРИСТОВУЙ ПАКУНКИ У ВІРТУАЛЬНИХ МАШИНАХ — СПІВПРАЦЯ
-- ВИКОРИСТОВУЙ ПОВТОРНО ВИПРАВЛЕННЯ У ЗНІМКАХ ВІРТУАЛЬНИХ ДИСКІВ — КОМЕРЦІЙНЕ ВИКОРИСТАННЯ
 - ПОЄДНУЙ КОМПОНЕНТИ У ВІРТУАЛЬНИХ МЕРЕЖАХ — ОСВІТА
 - ВИКОРИСТОВУЙ ПОВТОРНО КОМПОНЕНТИ У ВІРТУАЛЬНИХ МАШИНАХ — ДОСЛІДЖЕННЯ
 - ПОЄДНУЙ ФАЙЛИ У ВІРТУАЛЬНИХ МЕРЕЖАХ — ОСВІТА
@@ -9397,7 +9401,6 @@ These examples add no conditions. You can use the work in ways we haven’t thou
 - ВИКОРИСТОВУЙ ФАЙЛИ У ЗНІМКАХ ВІРТУАЛЬНИХ ДИСКІВ — ОНЛАЙН
 - ВИКОРИСТОВУЙ ПОВТОРНО МОДУЛІ У ВІРТУАЛЬНИХ МЕРЕЖАХ — ПРОФЕСІЙНЕ ВИКОРИСТАННЯ
 - ВИКОРИСТОВУЙ ФУНКЦІЇ У ВІРТУАЛЬНИХ МАШИНАХ — БЕЗКОШТОВНО
-- ВИКОРИСТОВУЙ ПОВТОРНО ДОКУМЕНТАЦІЯ У ЗНІМКАХ ВІРТУАЛЬНИХ ДИСКІВ — ВНУТРІШНЄ ВИКОРИСТАННЯ
 - ПОЄДНУЙ ТЕСТИ У ВІРТУАЛЬНИХ МЕРЕЖАХ — ЗОВНІШНЄ ВИКОРИСТАННЯ
 - ПРОДАВАЙ СКРИПТИ У ВІРТУАЛЬНИХ МАШИНАХ — ЛОКАЛЬНЕ ВИКОРИСТАННЯ
 - ПУБЛІКУЙ ІНТЕРФЕЙСИ У ЗНІМКАХ ВІРТУАЛЬНИХ ДИСКІВ — ОНЛАЙН
@@ -9465,7 +9468,6 @@ These examples add no conditions. You can use the work in ways we haven’t thou
 - ПУБЛІКУЙ МОДУЛІ У СІСТЭМАХ ЗБОРКІ — ЛАКАЛЬНАЕ ВЫКАРЫСТАННЕ
 - ПУБЛІКУЙ ФУНКЦЫІ У КАМПІЛЯЦЫЙНЫХ КАНВЕЕРАХ — АНЛАЙН
 - ВЫКАРЫСТОЎВАЙ ПАЎТОРНА БІБЛІЯТЭКІ У КАМПІЛЯЦЫЙНЫХ КАНВЕЕРАХ — ЭКСПЕРЫМЕНТЫ
-- ВЫКАРЫСТОЎВАЙ ПАЎТОРНА ІНТЭРФЕЙСЫ ПРЫ КАНТРОЛІ ЎЗНАЎЛЯЛЬНАСЦІ ЗБОРАК — ПРАФЕСІЙНАЕ ВЫКАРЫСТАННЕ
 - ВЫКАРЫСТОЎВАЙ ПАЎТОРНА ПРАЕКТЫ У СІСТЭМАХ ЗБОРКІ — СУПРАЦОЎНІЦТВА
 - ВЫКАРЫСТОЎВАЙ ПАЎТОРНА ПЕРАКЛАДЫ У КАМПІЛЯЦЫЙНЫХ КАНВЕЕРАХ — УНУТРАНАЕ ВЫКАРЫСТАННЕ
 - ВЫКАРЫСТОЎВАЙ ПАЎТОРНА ЗБОРКІ ПРЫ КАНТРОЛІ ЎЗНАЎЛЯЛЬНАСЦІ ЗБОРАК — ЗНЕШНЯЕ ВЫКАРЫСТАННЕ
@@ -9528,7 +9530,6 @@ These examples add no conditions. You can use the work in ways we haven’t thou
 - ПУБЛІКУЙ ТЭСТЫ У КАМПІЛЯЦЫЙНЫХ КАНВЕЕРАХ — ЭКСПЕРЫМЕНТЫ
 - ВЫКАРЫСТОЎВАЙ ПАЎТОРНА ПРАЕКТЫ У СІСТЭМАХ ЗБОРКІ — БЯСПЛАТНА
 - ВЫКАРЫСТОЎВАЙ ПАЎТОРНА ПЕРАКЛАДЫ У КАМПІЛЯЦЫЙНЫХ КАНВЕЕРАХ — ПЛАТНА
-- ВЫКАРЫСТОЎВАЙ ПАЎТОРНА ЗБОРКІ ПРЫ КАНТРОЛІ ЎЗНАЎЛЯЛЬНАСЦІ ЗБОРАК — ПУБЛІЧНАЕ ВЫКАРЫСТАННЕ
 - ВЫКАРЫСТОЎВАЙ ПАЎТОРНА ПАКЕТЫ У СІСТЭМАХ ЗБОРКІ — АСАБІСТАЕ ВЫКАРЫСТАННЕ
 - ВЫКАРЫСТОЎВАЙ ПАЎТОРНА ВЫПРАЎЛЕННІ У КАМПІЛЯЦЫЙНЫХ КАНВЕЕРАХ — КАМЕРЦЫЙНАЕ ВЫКАРЫСТАННЕ
 - ВЫКАРЫСТОЎВАЙ ПАЎТОРНА КАНФІГУРАЦЫІ ПРЫ КАНТРОЛІ ЎЗНАЎЛЯЛЬНАСЦІ ЗБОРАК — АДУКАЦЫЯ
@@ -9591,7 +9592,6 @@ These examples add no conditions. You can use the work in ways we haven’t thou
 - ПУБЛІКУЙ БІБЛІЯТЭКІ У КАМПІЛЯЦЫЙНЫХ КАНВЕЕРАХ — ПЛАТНА
 - ВЫКАРЫСТОЎВАЙ ПАЎТОРНА ПАКЕТЫ У СІСТЭМАХ ЗБОРКІ — СУПРАЦОЎНІЦТВА
 - ВЫКАРЫСТОЎВАЙ ПАЎТОРНА ВЫПРАЎЛЕННІ У КАМПІЛЯЦЫЙНЫХ КАНВЕЕРАХ — УНУТРАНАЕ ВЫКАРЫСТАННЕ
-- ВЫКАРЫСТОЎВАЙ ПАЎТОРНА КАНФІГУРАЦЫІ ПРЫ КАНТРОЛІ ЎЗНАЎЛЯЛЬНАСЦІ ЗБОРАК — ЗНЕШНЯЕ ВЫКАРЫСТАННЕ
 - ВЫКАРЫСТОЎВАЙ ПАЎТОРНА КАМПАНЕНТЫ У СІСТЭМАХ ЗБОРКІ — ЛАКАЛЬНАЕ ВЫКАРЫСТАННЕ
 - ВЫКАРЫСТОЎВАЙ ПАЎТОРНА КОД ПРЫ КАНТРОЛІ ЎЗНАЎЛЯЛЬНАСЦІ ЗБОРАК — ЗНЕШНЯЕ ВЫКАРЫСТАННЕ
 - ВЫКАРЫСТОЎВАЙ ПАЎТОРНА ФАЙЛЫ У СІСТЭМАХ ЗБОРКІ — ЛАКАЛЬНАЕ ВЫКАРЫСТАННЕ
@@ -13933,7 +13933,6 @@ These examples add no conditions. You can use the work in ways we haven’t thou
 - TUMIA TENA MIINGILIANO KATIKA MPANGO WA UREJESHAJI WA MFUMO — ELIMU
 - TUMIA TENA MIUNDO KATIKA HIFADHI NAKALA — UTAFITI
 - TUMIA TENA TAFSIRI KATIKA UREJESHAJI WA FAILI — MAJARIBIO YA KISAYANSI
-- TUMIA TENA MIUNDO ILIYOJENGWA KATIKA MPANGO WA UREJESHAJI WA MFUMO — MATUMIZI YA KITAALUMA
 - TUMIA TENA VIFURUSHI KATIKA HIFADHI NAKALA — USHIRIKIANO
 - TUMIA TENA VIRAKA KATIKA UREJESHAJI WA FAILI — MATUMIZI YA NDANI
 - TUMIA TENA MIPANGILIO KATIKA MPANGO WA UREJESHAJI WA MFUMO — MATUMIZI YA NJE
